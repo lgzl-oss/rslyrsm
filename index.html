@@ -1695,10 +1695,27 @@ async function baglan(pin, ad){
     peer.on('error', hataDinle);
     conn.on('open', ()=>{ clearTimeout(t); peer.off('error', hataDinle); P.conn=conn; conn.send({t:'katil', ad, cid:CID}); res(); });
     conn.on('data', m => mesajAl(conn, m));
-    conn.on('close', () => { if(P && P.conn===conn && P.d && P.d.f!=='kapali'){ P.koptu=true; oyuncuCiz(); } });
+    conn.on('close', () => { if(P && P.conn===conn && P.d && P.d.f!=='kapali'){ P.koptu=true; oyuncuCiz(); otoBaglan(); } });
     conn.on('error', ()=>{});
   });
 }
+// Kopunca kendiliğinden yeniden bağlanmayı dene (sunucu açık kaldıkça puan ve sıra korunur)
+function otoBaglan(){
+  if(!P || P.otoDeneme) return; P.otoDeneme=1;
+  const dene=async n=>{
+    if(!P || !P.koptu){ if(P) P.otoDeneme=0; return; }
+    if(document.hidden){ P.otoDeneme=0; return; }   // ekran açılınca tekrar denenir
+    try{ await baglan(P.pin,P.ad); if(P) P.otoDeneme=0; }
+    catch(e){ if(n<12) setTimeout(()=>dene(n+1), Math.min(8000,1500+n*700)); else if(P) P.otoDeneme=0; }
+  };
+  setTimeout(()=>dene(0), 800);
+}
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden) return;
+  if(typeof P!=='undefined' && P && P.koptu) otoBaglan();
+  // sunucu ekranı: arka plandan dönünce ekranı açık tutma iznini yeniden al
+  if(typeof S!=='undefined' && S && navigator.wakeLock){ navigator.wakeLock.request('screen').then(k=>{ S.kilit=k; }).catch(()=>{}); }
+});
 function mesajAl(conn, d){
   if(!P || P.conn!==conn || !d || typeof d!=='object') return;
   if(d.t==='dolu'){ P.dolu=true; oyuncuCiz(); return; }
@@ -1722,7 +1739,7 @@ function oyuncuCiz(){
   oyuncuMuzik();
   if(P.dolu){ v.append(el('h2',null,'Oda dolu'), el('p','not',`Bu odada en çok ${MAKS} kişi yarışabilir. Sunucudan yeni bir oda açmasını isteyebilirsin.`)); ayrilDugmesi(v,'Ana ekran'); return; }
   if(P.koptu){
-    v.append(el('span','etiket',`Oda ${P.pin} · ${P.ad}`), el('h2',null,'Bağlantı koptu'), el('p','not','Puanın sunucuda duruyor. Tekrar bağlanınca kaldığın yerden devam edersin.'));
+    v.append(el('span','etiket',`Oda ${P.pin} · ${P.ad}`), el('h2',null,'Bağlantı koptu'), el('p','not', P.otoDeneme ? 'Yeniden bağlanılıyor… Puanın sunucuda duruyor, kaldığın yerden devam edeceksin.' : 'Puanın sunucuda duruyor. Tekrar bağlanınca kaldığın yerden devam edersin.'));
     const s=el('div','sira'); const b=el('button','dugme','Tekrar bağlan'); b.type='button'; const h=el('p','hata'); h.hidden=true;
     b.onclick=async()=>{ b.disabled=true; b.textContent='Bağlanıyor…'; try{ await baglan(P.pin,P.ad); }catch(e){ h.textContent=hataMetni(e); h.hidden=false; b.disabled=false; b.textContent='Tekrar bağlan'; } };
     s.append(b); ayrilDugmesi(s); v.append(s,h); return;
