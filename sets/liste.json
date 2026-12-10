@@ -1,7 +1,281 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-28T18:49:08.265790+00:00",
+ "guncelleme": "2026-12-10T17:12:07.401320+00:00",
  "setler": [
+  {
+   "id": "set-regaib-gecesi",
+   "ad": "Regaib Gecesi",
+   "kaynak": "Sunum",
+   "tarih": "2026-12-10T17:12:07.401320+00:00",
+   "sorular": [
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Regâib\" kelimesinin anlamı nedir?",
+     "secenekler": [
+      "Bağışlanan günahlar",
+      "Gece yarısı kılınan namaz",
+      "Kandil ışıkları",
+      "Rağbet edilen, arzulanan şeyler"
+     ],
+     "dogru": 3,
+     "aciklama": "Regâib, ragbe kökünden gelir: istemek, gönülden yönelmek.",
+     "kaynak": "Slayt 4",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Regaib Gecesi hangi gecedir?",
+     "secenekler": [
+      "Receb'in yirmi yedinci gecesi",
+      "Şaban'ın on beşinci gecesi",
+      "Ramazan'ın ilk gecesi",
+      "Receb ayının ilk cuma gecesi"
+     ],
+     "dogru": 3,
+     "aciklama": "Üç ayların ilk kandilidir; aynı zamanda bir cuma gecesidir.",
+     "kaynak": "Slayt 1",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Üç aylar hangi aylardır?",
+     "secenekler": [
+      "Muharrem, Safer, Receb",
+      "Şaban, Ramazan, Şevval",
+      "Zilkade, Zilhicce, Muharrem",
+      "Receb, Şaban, Ramazan"
+     ],
+     "dogru": 3,
+     "aciklama": "Regaib Gecesi bu üç ayın ilk kapısıdır.",
+     "kaynak": "Slayt 1",
+     "zorluk": 1
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "Receb'in bir adı olan Recebü'l-Esabb'daki \"esabb\" ne demektir?",
+     "secenekler": [
+      "Dökmek, bol bol akıtmak",
+      "Saygı göstermek",
+      "Uyanmak",
+      "Tohum ekmek"
+     ],
+     "dogru": 0,
+     "aciklama": "Rahmetin bu ayda müminlere sel gibi döküldüğü anlatılır.",
+     "kaynak": "Slayt 9",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "Şualar'a göre başka vakitte on sevap olan bir hasene Receb-i Şerif'te kaça çıkar?",
+     "secenekler": [
+      "Üç yüze çıkar",
+      "Yüzden geçer",
+      "Bine çıkar",
+      "Otuz bine çıkar"
+     ],
+     "dogru": 1,
+     "aciklama": "Receb'de yüzden geçer, Şaban'da üç yüzden ziyade, Ramazan'da bine çıkar.",
+     "kaynak": "Slayt 10",
+     "zorluk": 2
+    },
+    {
+     "tur": "cumle_tamamlama",
+     "soru": "\"...cuma gecelerinde binlere ve Leyle-i Kadir'de ______ çıkar.\"",
+     "secenekler": [
+      "yüz bine",
+      "yirmi bine",
+      "otuz bine",
+      "on bine"
+     ],
+     "dogru": 2,
+     "aciklama": "Şualar'daki ifade: Leyle-i Kadir'de otuz bine çıkar.",
+     "kaynak": "Slayt 10",
+     "zorluk": 2
+    },
+    {
+     "tur": "cumle_tamamlama",
+     "soru": "\"Üç saatte yüz defa, belki fazla tekrarla melek-i ______ yüksek ve şiddetli tesbihatıyla öyle bir rahmet yağdı ki...\"",
+     "secenekler": [
+      "bahrin",
+      "ra'dın",
+      "rahmetin",
+      "semanın"
+     ],
+     "dogru": 1,
+     "aciklama": "Bediüzzaman, yaşadığı Regaib Gecesini Sikke-i Tasdik-i Gaybî'de böyle anlatır.",
+     "kaynak": "Slayt 7",
+     "zorluk": 3
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Melek-i ra'd\" ifadesindeki \"ra'd\" ne demektir?",
+     "secenekler": [
+      "Bulut",
+      "Gök gürültüsü",
+      "Şimşek",
+      "Yağmur"
+     ],
+     "dogru": 1,
+     "aciklama": "Ra'd Sûresi 13. âyet: Gök gürültüsü O'nu hamd ile tesbih eder.",
+     "kaynak": "Slayt 7",
+     "zorluk": 2
+    },
+    {
+     "tur": "cumle_tamamlama",
+     "soru": "Bediüzzaman o geceyi anlatırken şöyle der: \"...ve kâinat o geceyi ______ diye gösterdi.\"",
+     "secenekler": [
+      "selamlıyor",
+      "bekliyor",
+      "seyrediyor",
+      "alkışlıyor"
+     ],
+     "dogru": 3,
+     "aciklama": "Gök gürültüsü alkış, yağmur rahmet olarak anlatılır.",
+     "kaynak": "Slayt 7",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "Bediüzzaman'ın Regaib Gecesi şahitliği hangi eserde geçer?",
+     "secenekler": [
+      "İşârâtü'l-İ'câz",
+      "Mesnevî-i Nuriye",
+      "Muhâkemat",
+      "Sikke-i Tasdik-i Gaybî"
+     ],
+     "dogru": 3,
+     "aciklama": "Sunumda okunan Risale metni bu eserden alınmıştır.",
+     "kaynak": "Slayt 7",
+     "zorluk": 3
+    },
+    {
+     "tur": "genel",
+     "soru": "\"Seni ancak âlemlere rahmet olarak gönderdik\" âyeti hangi sûrededir?",
+     "secenekler": [
+      "Enbiyâ Sûresi",
+      "Fetih Sûresi",
+      "Ahzâb Sûresi",
+      "Ra'd Sûresi"
+     ],
+     "dogru": 0,
+     "aciklama": "Enbiyâ Sûresi, 107. âyet. Üstad metinde Rahmeten li'l-Âlemîn ifadesini kullanır.",
+     "kaynak": "Slayt 8",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "\"Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur\" âyeti hangi sûrededir?",
+     "secenekler": [
+      "Enbiyâ Sûresi",
+      "Bakara Sûresi",
+      "Ra'd Sûresi",
+      "Yâsîn Sûresi"
+     ],
+     "dogru": 2,
+     "aciklama": "Ra'd Sûresi, 28. âyet.",
+     "kaynak": "Slayt 6",
+     "zorluk": 2
+    },
+    {
+     "tur": "cumle_tamamlama",
+     "soru": "Receb girince okunan dua: \"Allah'ım! Receb ve Şaban'ı bize mübarek kıl ve bizi ______ ulaştır.\"",
+     "secenekler": [
+      "Ramazan'a",
+      "Kâbe'ye",
+      "bayrama",
+      "Kadir Gecesine"
+     ],
+     "dogru": 0,
+     "aciklama": "Taberânî ve Ahmed bin Hanbel'in rivayet ettiği dua.",
+     "kaynak": "Slayt 11",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Üç aylar için yapılan benzetmede Şaban ne ayıdır?",
+     "secenekler": [
+      "Dinlenme ayı",
+      "Ekim ayı",
+      "Sulama ve bakım ayı",
+      "Hasat ayı"
+     ],
+     "dogru": 2,
+     "aciklama": "Receb ekim, Şaban sulama ve bakım, Ramazan hasat ayıdır.",
+     "kaynak": "Slayt 12",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Bediüzzaman'a göre mübarek üç aylar kazanana ne kazandırır?",
+     "secenekler": [
+      "Kırk yıllık ibadet sevabı",
+      "Bir yıllık oruç sevabı",
+      "Bin senelik bir ömür",
+      "Seksen küsur senelik manevî bir ömür"
+     ],
+     "dogru": 3,
+     "aciklama": "Kadir Gecesi bin aydan hayırlıdır; bin ay seksen üç sene eder.",
+     "kaynak": "Slayt 17",
+     "zorluk": 2
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Şuhûr-u selâse\" ne demektir?",
+     "secenekler": [
+      "Üç namaz vakti",
+      "Üç gece",
+      "Üç aylar",
+      "Üç kandil"
+     ],
+     "dogru": 2,
+     "aciklama": "Şuhûr aylar, selâse üç demektir.",
+     "kaynak": "Slayt 17",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "Abdullah bin Zübeyr'e göre Receb'de bir mümin kardeşini gam ve üzüntüden kurtarana ne ihsan edilir?",
+     "secenekler": [
+      "Firdevs'te gözünün görebildiği kadar büyük bir saray",
+      "Cennette bir bahçe",
+      "Kevser'den bir kâse su",
+      "Bin yıllık ibadet sevabı"
+     ],
+     "dogru": 0,
+     "aciklama": "Gunyetü't-Tâlibîn'de nakledilir.",
+     "kaynak": "Slayt 16",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "Cemaatle kılınan namaz tek başına kılınandan kaç derece daha faziletlidir?",
+     "secenekler": [
+      "Yirmi yedi",
+      "Kırk",
+      "On",
+      "Yetmiş"
+     ],
+     "dogru": 0,
+     "aciklama": "Buhârî ve Müslim'in rivayetidir.",
+     "kaynak": "Slayt 14",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Duanın geri çevrilmediği beş gece rivayetinde hangisi sayılmaz?",
+     "secenekler": [
+      "Regaib Gecesi",
+      "Cuma gecesi",
+      "Kurban bayramı gecesi",
+      "Mirac Gecesi"
+     ],
+     "dogru": 3,
+     "aciklama": "Beş gece: Regaib, Şaban'ın on beşinci gecesi, cuma gecesi, Ramazan ve Kurban bayramı geceleri.",
+     "kaynak": "Slayt 15",
+     "zorluk": 2
+    }
+   ]
+  },
   {
    "id": "set-siyer-ortaokul",
    "ad": "Siyer (Ortaokul)",
