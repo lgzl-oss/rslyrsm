@@ -1,7 +1,15 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-25T21:28:29.346263+00:00",
+ "guncelleme": "2026-12-10T16:54:20.913995+00:00",
  "sunumlar": [
+  {
+   "id": "regaib-gecesi",
+   "ad": "Regaib Gecesi",
+   "yer": "Sikke-i Tasdik-i Gaybî, Şualar, Lâhika mektupları",
+   "dosya": "regaib-gecesi.html",
+   "slayt": 18,
+   "tarih": "2026-12-10T16:54:20.913995+00:00"
+  },
   {
    "id": "avrupa-ve-din",
    "ad": "Avrupa Dinden Neden Uzaklaştı?",
