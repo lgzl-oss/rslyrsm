@@ -1,7 +1,23 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-10T16:54:20.913995+00:00",
+ "guncelleme": "2026-12-18T17:20:47.584498+00:00",
  "sunumlar": [
+  {
+   "id": "fenler-konusuyor",
+   "ad": "Fenler Konuşuyor",
+   "yer": "Meyve Risalesi, Altıncı Mesele · ortaokul",
+   "dosya": "fenler-konusuyor.html",
+   "slayt": 19,
+   "tarih": "2026-12-18T17:20:47.584498+00:00"
+  },
+  {
+   "id": "her-ders-allahi-anlatir",
+   "ad": "Her Ders Allah'ı Anlatır",
+   "yer": "Meyve Risalesi, Altıncı Mesele · çocuklar",
+   "dosya": "her-ders-allahi-anlatir.html",
+   "slayt": 15,
+   "tarih": "2026-12-18T17:20:47.584498+00:00"
+  },
   {
    "id": "regaib-gecesi",
    "ad": "Regaib Gecesi",

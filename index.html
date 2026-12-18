@@ -517,7 +517,8 @@ async function sunumListeCiz(){
     b.append(el('b', null, x.ad)); if (x.yer) b.append(el('span','sunum-yer', x.yer)); b.append(el('span','not', `${x.slayt ? x.slayt + ' slayt · ' : ''}herkes görebilir`));
     const d = el('div','sira');
     const o = el('button','dugme','Sun'); o.type = 'button'; o.onclick = () => sunumAc('sunumlar/' + encodeURIComponent(x.dosya));
-    d.append(o);
+    const ind = el('a','dugme ikincil kucuk','İndir'); ind.href = 'sunumlar/' + encodeURIComponent(x.dosya); ind.setAttribute('download', String(x.dosya || 'sunum.html')); ind.title = 'Sunum dosyasını (.html) indir';
+    d.append(o, ind);
     if (ghAnahtar()) {
       const y = el('button','dugme ikincil kucuk','Listeden kaldır'); y.type = 'button';
       y.onclick = async () => {
@@ -1323,7 +1324,7 @@ function setListeCiz(){
       if(s2.dataset.onay){ setleriYaz(setleriAl().filter(x=>x.id!==set.id)); setListeCiz(); return; }
       s2.dataset.onay='1'; s2.textContent='Silmek için tekrar bas'; setTimeout(()=>{ if(s2.isConnected){ delete s2.dataset.onay; s2.textContent='Sil'; } },4000);
     };
-    d.append(o,kh,i,s2); k.append(b,d,notSatir); kap.append(k); sunumLinkleri(set, d);
+    d.append(o,kh,i,s2); k.append(b,d,notSatir); kap.append(k);
   });
   kap.append(bos);
   const pk=el('div','yigin'); kap.append(pk); paylasilanCiz(pk);
@@ -1334,28 +1335,8 @@ async function paylasilanSetler(){
   const a=ghAnahtar(); if(a){ try{ return (await ghOku(a)).data.setler; }catch(e){} }
   try{ const r=await fetch(PAYLASIM_URL+'?t='+Date.now(),{cache:'no-store'}); if(!r.ok) return []; const v=await r.json(); return Array.isArray(v&&v.setler)?v.setler:[]; }catch(e){ return []; }
 }
-/* Setin sunumu: sets/liste.json'daki "sunum" alanı [{ad, dosya}] ya da sunumlar/liste.json'da aynı ad/kimlikli sunum */
-const SUNUM_DOSYA=/^[a-z0-9][a-z0-9-]*\.html$/i;
-function sunumAlani(v){ return (Array.isArray(v)?v:v?[v]:[]).map(x=>typeof x==='string'?{ad:'',dosya:x}:{ad:String(x&&x.ad||''),dosya:String(x&&x.dosya||'')}).filter(x=>SUNUM_DOSYA.test(x.dosya)).slice(0,4); }
-let sunumListeSoz=null;
-function sunumListesi(){ if(!sunumListeSoz) sunumListeSoz=fetch('sunumlar/liste.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>Array.isArray(v&&v.sunumlar)?v.sunumlar:[]).catch(()=>[]); return sunumListeSoz; }
-const adNorm=x=>String(x||'').toLocaleLowerCase('tr').replace(/\(.*?\)/g,'').replace(/[^a-zçğıöşüâîû0-9]/g,'');
-async function setSunumlari(set){
-  if(set.sunum&&set.sunum.length) return set.sunum;
-  const l=await sunumListesi(), n=adNorm(set.ad), id=String(set.id||'').replace(/^set-/,'');
-  const x=l.find(y=>y&&(y.id===id||(n&&adNorm(y.ad)===n)));
-  return x&&SUNUM_DOSYA.test(x.dosya)?[{ad:'',dosya:x.dosya}]:[];
-}
-async function sunumLinkleri(set, kap){
-  const l=await setSunumlari(set); if(!l.length||!kap.isConnected) return;
-  l.forEach(x=>{
-    const a=el('a','dugme ikincil kucuk', l.length>1&&x.ad ? `Sunumu indir · ${x.ad}` : 'Sunumu indir');
-    a.href='sunumlar/'+encodeURIComponent(x.dosya); a.setAttribute('download', x.dosya); a.title='Sunum dosyasını (.html) indir';
-    kap.append(a);
-  });
-}
 function setNormalize(s){
-  return {id:String(s.id||('p'+rastgele(6))), ad:String(s.ad||'Paylaşılan set').slice(0,60), kaynak:String(s.kaynak||''), uretim:null, tarih:s.tarih||new Date().toISOString(), sunum:sunumAlani(s.sunum),
+  return {id:String(s.id||('p'+rastgele(6))), ad:String(s.ad||'Paylaşılan set').slice(0,60), kaynak:String(s.kaynak||''), uretim:null, tarih:s.tarih||new Date().toISOString(),
     sorular:(s.sorular||[]).map(q=>{ const t=soruTemizle({...q, kaynak:q.kaynak}); return t?{tur:t.tur,soru:t.soru,secenekler:t.secenekler,dogru:t.dogru,aciklama:t.aciklama,kaynakNot:t.kaynakNot,kat:t.kat}:null; }).filter(Boolean)};
 }
 async function paylasilanCiz(kap){
@@ -1368,7 +1349,7 @@ async function paylasilanCiz(kap){
     const k=el('div','kart set'); const b=el('div','bilgi');
     b.append(el('b',null,set.ad), el('span','not',`${set.sorular.length} soru · herkes görebilir`));
     const o=el('button','dugme','Oyna'); o.type='button'; o.onclick=()=>setOyna(set);
-    const d=el('div','sira'); d.append(o); sunumLinkleri(set, d);
+    const d=el('div','sira'); d.append(o);
     if(ghAnahtar()){
       const x=el('button','dugme ikincil kucuk','Listeden kaldır'); x.type='button';
       x.onclick=async()=>{
