@@ -1,7 +1,291 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-10T17:12:07.401320+00:00",
+ "guncelleme": "2026-12-18T17:11:40.310149+00:00",
  "setler": [
+  {
+   "id": "set-her-ders-allahi-anlatir-kolay",
+   "ad": "Her Ders Allah'ı Anlatır (Kolay)",
+   "kaynak": "Sunum",
+   "tarih": "2026-12-18T17:11:40.310149+00:00",
+   "sorular": [
+    {
+     "tur": "genel",
+     "soru": "Liseli gençler Üstad'ın yanına hangi şehirde geldiler?",
+     "secenekler": [
+      "Denizli",
+      "Kastamonu",
+      "Isparta",
+      "Emirdağ"
+     ],
+     "dogru": 1,
+     "aciklama": "Kastamonu'da lise talebelerinden bir kısmı Üstad'ın yanına geldi.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Gençler Üstad'dan ne istediler?",
+     "secenekler": [
+      "Bize bir kitap hediye et",
+      "Bize ders çalıştır",
+      "Bize Hâlıkımızı tanıttır",
+      "Bize bir hikâye anlat"
+     ],
+     "dogru": 2,
+     "aciklama": "Muallimleri Allah'tan bahsetmediği için yaratanlarını tanımak istediler.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Hâlık\" kelimesinin anlamı nedir?",
+     "secenekler": [
+      "Yolcu",
+      "Yaratan",
+      "Koruyan",
+      "Öğreten"
+     ],
+     "dogru": 1,
+     "aciklama": "Hâlık: yaratan. Hâlıkımız: bizi yaratan Allah.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Muallim\" kelimesinin anlamı nedir?",
+     "secenekler": [
+      "Doktor",
+      "Öğrenci",
+      "Asker",
+      "Öğretmen"
+     ],
+     "dogru": 3,
+     "aciklama": "Muallim: öğretmen.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Talebe\" kelimesinin anlamı nedir?",
+     "secenekler": [
+      "Öğrenci",
+      "Kitap",
+      "Okul",
+      "Öğretmen"
+     ],
+     "dogru": 0,
+     "aciklama": "Talebe: öğrenci.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Üstad \"Muallimleri değil, onları dinleyiniz\" derken kimi kastediyor?",
+     "secenekler": [
+      "Gençlerin anne babalarını",
+      "Kendi arkadaşlarını",
+      "Şehrin büyüklerini",
+      "Gençlerin okuduğu fenleri (dersleri)"
+     ],
+     "dogru": 3,
+     "aciklama": "Her fen, kendi lisan-ı mahsusuyla durmadan Allah'tan bahseder.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "dogru_yanlis",
+     "soru": "Üstad'a göre sadece din dersleri Allah'tan bahseder.",
+     "secenekler": [
+      "Doğru",
+      "Yanlış"
+     ],
+     "dogru": 1,
+     "aciklama": "Okunan fenlerin her biri, kendi diliyle Allah'ı tanıtır.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Birinci misalde yeryüzü neye benzetiliyor?",
+     "secenekler": [
+      "Büyük bir eczaneye",
+      "Bir hastaneye",
+      "Bir pazara",
+      "Bir okula"
+     ],
+     "dogru": 0,
+     "aciklama": "Bitki ve hayvanlar, içinde şifalı macunlar bulunan kavanozlar gibidir.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Fabrika misalinde binlerce çeşit kumaş neyden dokunuyor?",
+     "secenekler": [
+      "Renkli iplik yığınlarından",
+      "Yüzlerce farklı maddeden",
+      "Basit bir maddeden",
+      "Altından"
+     ],
+     "dogru": 2,
+     "aciklama": "Toprak da tek maddeden binlerce çeşit meyve ve çiçek çıkarır.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "cumle_tamamlama",
+     "soru": "\"Baharı bir büyük ______ gibi binler ayrı ayrı taamlarla doldurarak…\"",
+     "secenekler": [
+      "vagon",
+      "sepet",
+      "gemi",
+      "sandık"
+     ],
+     "dogru": 0,
+     "aciklama": "Bahar, kışın yiyeceği tükenen canlılara yiyecek getiren bir vagon gibidir.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Zîhayat\" kelimesinin anlamı nedir?",
+     "secenekler": [
+      "Yiyecek",
+      "Bahçe",
+      "Mevsim",
+      "Canlı"
+     ],
+     "dogru": 3,
+     "aciklama": "Zîhayat: hayat sahibi, canlı.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Ordu misalinde kaç çeşit bitki ve hayvan türünden bahsediliyor?",
+     "secenekler": [
+      "Dört milyon",
+      "Dört yüz bin",
+      "Dört bin",
+      "Kırk"
+     ],
+     "dogru": 1,
+     "aciklama": "Dört yüz bin türün elbisesi, erzakı ve silahı bir tek Kumandan tarafından verilir.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Güneş sönmesin diye her gün ne kadar gaz yağı lazım olurdu?",
+     "secenekler": [
+      "Dünyanın bütün denizleri kadar",
+      "Bir göl kadar",
+      "Bir kova kadar",
+      "Bir şehir dolusu"
+     ],
+     "dogru": 0,
+     "aciklama": "Ama Allah Güneş'i gaz yağı, kömür ve odun olmadan yakar.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Küre-i arz\" ne demektir?",
+     "secenekler": [
+      "Ay",
+      "Gökyüzü",
+      "Dünya, yerküre",
+      "Güneş"
+     ],
+     "dogru": 2,
+     "aciklama": "Küre-i arz: yer küresi, yani Dünya.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Kitap misalinde çekirdek gibi küçücük bir noktaya ne yazıldığı söyleniyor?",
+     "secenekler": [
+      "Bir harita",
+      "Bir kitabın tam fihristesi",
+      "Bir şiir",
+      "Bir isim"
+     ],
+     "dogru": 1,
+     "aciklama": "Çekirdekte koca bir ağacın bütün planı yazılıdır.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Fihrist\" kelimesinin anlamı nedir?",
+     "secenekler": [
+      "Kapak",
+      "Kalem",
+      "Şiir",
+      "İçindekiler"
+     ],
+     "dogru": 3,
+     "aciklama": "Fihrist: bir kitabın içindekiler kısmı.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Meryem Sûresi 65. âyete göre Allah kimin Rabbidir?",
+     "secenekler": [
+      "Sadece insanların",
+      "Sadece yerin",
+      "Göklerin, yerin ve ikisi arasındakilerin",
+      "Sadece göklerin"
+     ],
+     "dogru": 2,
+     "aciklama": "Kur'an Allah'ı çok defa \"göklerin ve yerin Rabbi\" diye tanıtır.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "cumle_tamamlama",
+     "soru": "\"Onu tanıyan ve itaat eden, ______ dahi olsa bahtiyardır.\"",
+     "secenekler": [
+      "yolda",
+      "zindanda",
+      "çarşıda",
+      "sarayda"
+     ],
+     "dogru": 1,
+     "aciklama": "Mutluluk, Allah'ı tanıyan kalptedir.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "kelime_anlami",
+     "soru": "\"Bahtiyar\" kelimesinin anlamı nedir?",
+     "secenekler": [
+      "Yorgun",
+      "Mutsuz",
+      "Mutlu",
+      "Zengin"
+     ],
+     "dogru": 2,
+     "aciklama": "Bahtiyar: mutlu. Bedbaht: mutsuz.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    },
+    {
+     "tur": "dogru_yanlis",
+     "soru": "Üstad'a göre Allah'ı unutan, saraylarda da olsa zindandadır.",
+     "secenekler": [
+      "Doğru",
+      "Yanlış"
+     ],
+     "dogru": 0,
+     "aciklama": "Onu unutan, saraylarda da olsa zindandadır, bedbahttır.",
+     "kaynak": "Meyve Risalesi, Altıncı Mesele",
+     "zorluk": 1
+    }
+   ]
+  },
   {
    "id": "set-regaib-gecesi",
    "ad": "Regaib Gecesi",
