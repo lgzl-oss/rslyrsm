@@ -1,7 +1,219 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-18T17:11:40.310149+00:00",
+ "guncelleme": "2026-12-24T09:13:19.937999+00:00",
  "setler": [
+  {
+   "id": "set-miles-and-smiles",
+   "ad": "Miles&Smiles",
+   "kaynak": "Konu",
+   "tarih": "2026-12-24T09:13:19.937999+00:00",
+   "sorular": [
+    {
+     "tur": "genel",
+     "soru": "Miles&Smiles programına yeni katılan bir üyenin üyeliği hangi statüyle başlar?",
+     "secenekler": [
+      "Classic Plus",
+      "Classic",
+      "Elite",
+      "Silver"
+     ],
+     "dogru": 1,
+     "aciklama": "Programa katılan herkes Classic statüyle başlar; Statü Mil biriktikçe üst statülere geçer.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Miles&Smiles statülerinin alttan üste doğru doğru sıralaması hangisidir?",
+     "secenekler": [
+      "Classic → Elite → Classic Plus → Elite Plus",
+      "Classic → Classic Plus → Elite Plus → Elite",
+      "Classic → Classic Plus → Elite → Elite Plus",
+      "Classic Plus → Classic → Elite → Elite Plus"
+     ],
+     "dogru": 2,
+     "aciklama": "Dört statü sırasıyla Classic, Classic Plus, Elite ve Elite Plus'tır.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 1
+    },
+    {
+     "tur": "genel",
+     "soru": "Son 12 ayda kaç Statü Mil kazanan üye Elite statüye yükselir?",
+     "secenekler": [
+      "25.000",
+      "40.000",
+      "60.000",
+      "80.000"
+     ],
+     "dogru": 1,
+     "aciklama": "Elite için son 12 ayda 40.000 Statü Mil gerekir. Classic Plus için 25.000, Elite Plus için 80.000 Statü Mil gerekir.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 2
+    },
+    {
+     "tur": "cumle_tamamlama",
+     "soru": "Boşluğu doldurun: \"Son 12 ayda ______ Statü Mil kazanan üye Elite Plus statüye yükselir.\"",
+     "secenekler": [
+      "50.000",
+      "100.000",
+      "60.000",
+      "80.000"
+     ],
+     "dogru": 3,
+     "aciklama": "Elite Plus, programın en üst statüsüdür ve son 12 ayda 80.000 Statü Mil ister.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "Classic Plus statüye Statü Mil yerine uçuş sayısıyla da geçilebilir. Son 12 ayda kaç uçuş gerekir?",
+     "secenekler": [
+      "20",
+      "30",
+      "40",
+      "60"
+     ],
+     "dogru": 2,
+     "aciklama": "25.000 Statü Mil ya da son 12 ayda 40 uçuş (ödül biletler hariç) Classic Plus için yeterlidir.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 3
+    },
+    {
+     "tur": "dogru_yanlis",
+     "soru": "Ödül biletle yapılan uçuşlar da Classic Plus için gereken uçuş sayısına dahil edilir.",
+     "secenekler": [
+      "Doğru",
+      "Yanlış"
+     ],
+     "dogru": 1,
+     "aciklama": "Uçuş sayısıyla statü kazanma ve korumada ödül biletler hariç tutulur.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 3
+    },
+    {
+     "tur": "genel",
+     "soru": "Kazanılan bir Miles&Smiles statüsü ne kadar süre geçerlidir?",
+     "secenekler": [
+      "6 ay",
+      "1 yıl",
+      "2 yıl",
+      "5 yıl"
+     ],
+     "dogru": 2,
+     "aciklama": "Statü 2 yıl geçerlidir. Koruma şartları sağlanırsa yeni 2 yıllık dönem, eski statünün bittiği günün ertesinde başlar.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "Miles&Smiles hesabındaki Millerin geçerlilik süresi kaç yıldır?",
+     "secenekler": [
+      "1 yıl",
+      "3 yıl",
+      "5 yıl",
+      "Süresiz"
+     ],
+     "dogru": 1,
+     "aciklama": "Tüm statülerde Millerin geçerlilik süresi 3 yıldır.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Statü ve Ayrıcalıklar",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "Elite statüdeki bir Miles&Smiles üyesi, Star Alliance ağında hangi statünün ayrıcalıklarından yararlanır?",
+     "secenekler": [
+      "Star Alliance Silver",
+      "Star Alliance Gold",
+      "Star Alliance Platinum",
+      "Star Alliance Diamond"
+     ],
+     "dogru": 1,
+     "aciklama": "Elite ve Elite Plus üyeler Star Alliance Gold, Classic Plus üyeler Star Alliance Silver ayrıcalıklarından yararlanır.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 2
+    },
+    {
+     "tur": "dogru_yanlis",
+     "soru": "Classic Plus üyeler Star Alliance Silver ayrıcalıklarından yararlanır.",
+     "secenekler": [
+      "Doğru",
+      "Yanlış"
+     ],
+     "dogru": 0,
+     "aciklama": "Classic Plus statüsünün Star Alliance'taki karşılığı Silver'dır.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "Türk Hava Yolları Star Alliance'a hangi yıl katıldı?",
+     "secenekler": [
+      "2000",
+      "2004",
+      "2008",
+      "2012"
+     ],
+     "dogru": 2,
+     "aciklama": "THY, 1 Nisan 2008'de İstanbul'daki bir törenle Star Alliance'ın 20. üyesi oldu. Miles&Smiles üyeleri o tarihten beri Star Alliance ayrıcalıklarından yararlanıyor.",
+     "kaynak": "Star Alliance / THY basın açıklaması, Nisan 2008",
+     "zorluk": 3
+    },
+    {
+     "tur": "genel",
+     "soru": "Statüsünü korumak ya da yükseltmek isteyen üye eksik Statü Milini satın alabilir. 1.000 Statü Milin fiyatı nedir?",
+     "secenekler": [
+      "35 USD",
+      "50 USD",
+      "70 USD",
+      "100 USD"
+     ],
+     "dogru": 2,
+     "aciklama": "1.000 Statü Mil 70 USD karşılığında satın alınabilir.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 3
+    },
+    {
+     "tur": "cumle_tamamlama",
+     "soru": "Boşluğu doldurun: \"Miles&Smiles ortak kredi kartı harcamalarından kazanılan Milleri dönüştürürken ______ Mil = 1 Statü Mil olarak hesaplanır.\"",
+     "secenekler": [
+      "2",
+      "5",
+      "10",
+      "20"
+     ],
+     "dogru": 1,
+     "aciklama": "Kredi kartından kazanılan Miller 5'e 1 oranında Statü Mile dönüşür; en fazla 200.000 Mil = 40.000 Statü Mil.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 3
+    },
+    {
+     "tur": "dogru_yanlis",
+     "soru": "Uçuşlardan kazanılan Statü Mil, uçulan parkurun mesafesine göre belirlenir.",
+     "secenekler": [
+      "Doğru",
+      "Yanlış"
+     ],
+     "dogru": 0,
+     "aciklama": "Statü Mil uçulan mesafeye göre hesaplanır; miktar biletin rezervasyon sınıfına göre artıp azalabilir.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Üyelik Statüleri",
+     "zorluk": 2
+    },
+    {
+     "tur": "genel",
+     "soru": "Elite Plus üyelere tanınan \"Elite Kart Hediye\" ayrıcalığıyla en fazla kaç kişiye Elite kart hediye edilebilir?",
+     "secenekler": [
+      "1",
+      "2",
+      "3",
+      "5"
+     ],
+     "dogru": 2,
+     "aciklama": "Elite Plus üyeler 3 Elite kart hediye edebilir; her biri 40.000 Mil karşılığındadır ve bu hak bir kez kullanılır.",
+     "kaynak": "turkishairlines.com – Miles&Smiles Statü ve Ayrıcalıklar",
+     "zorluk": 3
+    }
+   ]
+  },
   {
    "id": "set-her-ders-allahi-anlatir-kolay",
    "ad": "Her Ders Allah'ı Anlatır (Kolay)",
