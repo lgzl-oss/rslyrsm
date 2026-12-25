@@ -1,7 +1,293 @@
 {
   "surum": 1,
-  "guncelleme": "2026-12-24T19:55:37.264424+00:00",
+  "guncelleme": "2026-12-25T18:29:31.362426+00:00",
   "setler": [
+    {
+      "id": "set-iki-kardes-ve-sirli-kuyu",
+      "ad": "İki Kardeş ve Sırlı Kuyu",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-25T18:29:31.362426+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "İki kardeş, yol ayrımında kime yol sordu?",
+          "secenekler": [
+            "Bir çobana",
+            "Ciddi, bilgili bir adama",
+            "Bir aslana",
+            "Bir çocuğa"
+          ],
+          "dogru": 1,
+          "aciklama": "Adam onlara sağ ve sol yolun farkını anlattı.",
+          "kaynak": "Slayt 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Sağ yolda ne vardı?",
+          "secenekler": [
+            "Uyulacak kurallar, emniyet ve saadet",
+            "Tehlike ve sıkıntı",
+            "Sadece oyun",
+            "Hiçbir şey"
+          ],
+          "dogru": 0,
+          "aciklama": "Küçük zahmetin içinde emniyet ve saadet vardır.",
+          "kaynak": "Slayt 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kırmızı kardeş neden sol yolu seçti?",
+          "secenekler": [
+            "Sırf serbest kalmak için",
+            "Orada evi olduğu için",
+            "Yol kısa olduğu için",
+            "Kardeşi istediği için"
+          ],
+          "dogru": 0,
+          "aciklama": "Kurallara uymak istemedi, serbestliği tercih etti.",
+          "kaynak": "Slayt 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Çölde kırmızı kardeşin peşine kim düştü?",
+          "secenekler": [
+            "Ayı",
+            "Kurt",
+            "Fil",
+            "Aslan"
+          ],
+          "dogru": 3,
+          "aciklama": "Aslan ona hücum etti, o da kaçtı.",
+          "kaynak": "Slayt 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "cumle_tamamlama",
+          "soru": "“______ arşın derinliğinde, susuz bir kuyuya rast geldi.”",
+          "secenekler": [
+            "Yedi",
+            "Bin",
+            "Altmış",
+            "On"
+          ],
+          "dogru": 2,
+          "aciklama": "Altmış arşın, altmış yıllık bir ömre işarettir.",
+          "kaynak": "Slayt 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kuyunun dibinde kim vardı?",
+          "secenekler": [
+            "Uyuyan bir kedi",
+            "Ağzını açmış bir ejderha",
+            "Bir balık",
+            "Bir at"
+          ],
+          "dogru": 1,
+          "aciklama": "Yukarıda aslan, aşağıda ejderha vardı.",
+          "kaynak": "Slayt 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Ağacın köklerini kimler kemiriyordu?",
+          "secenekler": [
+            "Bir beyaz, bir siyah fare",
+            "İki tavşan",
+            "İki sincap",
+            "Karıncalar"
+          ],
+          "dogru": 0,
+          "aciklama": "Kökleri biri beyaz, biri siyah iki fare kemiriyordu.",
+          "kaynak": "Slayt 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kuyudaki ağacın şaşırtıcı özelliği neydi?",
+          "secenekler": [
+            "Konuşması",
+            "Yapraklarının altından olması",
+            "Üstünde her çeşit meyvenin olması",
+            "Yürümesi"
+          ],
+          "dogru": 2,
+          "aciklama": "Bir incir ağacıydı ama üstünde başka başka meyveler vardı.",
+          "kaynak": "Slayt 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kırmızı kardeş kuyuda ne yaptı?",
+          "secenekler": [
+            "Uyudu",
+            "Bir şey yokmuş gibi yapıp meyveleri yedi",
+            "Aslanla konuştu",
+            "Dua etti"
+          ],
+          "dogru": 1,
+          "aciklama": "Kendini bir bahçede sanıp kendi kendini aldattı.",
+          "kaynak": "Slayt 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "cumle_tamamlama",
+          "soru": "“Her şeyin ______ bak!”",
+          "secenekler": [
+            "büyüğüne",
+            "fiyatına",
+            "rengine",
+            "iyisine"
+          ],
+          "dogru": 3,
+          "aciklama": "Mavi kardeş bu kurala uydu, kirli şeylere bakmadı.",
+          "kaynak": "Slayt 8",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Mavi kardeş kuyuda ne anladı?",
+          "secenekler": [
+            "Rüya gördüğünü",
+            "Kuyunun boş olduğunu",
+            "Bu işlerin gizli bir Hâkimin emriyle olduğunu",
+            "Yolunu şaşırdığını"
+          ],
+          "dogru": 2,
+          "aciklama": "Hiçbir şey başıboş değildi; o da dua edip sığındı.",
+          "kaynak": "Slayt 9",
+          "zorluk": 1
+        },
+        {
+          "tur": "kelime_anlami",
+          "soru": "“Dehâlet etmek” ne demektir?",
+          "secenekler": [
+            "Kızmak",
+            "Sığınmak",
+            "Saklanmak",
+            "Kaçmak"
+          ],
+          "dogru": 1,
+          "aciklama": "“Sana dehâlet ediyorum”, sana sığınıyorum demektir.",
+          "kaynak": "Slayt 9",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Mavi kardeşin duasından sonra ne oldu?",
+          "secenekler": [
+            "Kuyu suyla doldu",
+            "Yağmur yağdı",
+            "Ağaç kurudu",
+            "Kuyunun duvarı yarıldı, bahçeye kapı açıldı"
+          ],
+          "dogru": 3,
+          "aciklama": "Şahane, temiz ve güzel bir bahçeye kapı açıldı.",
+          "kaynak": "Slayt 10",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Aslan, mavi kardeş için neye dönüştü?",
+          "secenekler": [
+            "Bir kediye",
+            "Bir kuşa",
+            "Bir ağaca",
+            "Uysal bir ata"
+          ],
+          "dogru": 3,
+          "aciklama": "Aslan, ona musahhar bir at şekline girdi.",
+          "kaynak": "Slayt 10",
+          "zorluk": 1
+        },
+        {
+          "tur": "kelime_anlami",
+          "soru": "“Musahhar” ne demektir?",
+          "secenekler": [
+            "Emrine verilmiş, uysal",
+            "Korkunç",
+            "Çok hızlı",
+            "Görünmez"
+          ],
+          "dogru": 0,
+          "aciklama": "At, mavi kardeşin emrine verilmişti.",
+          "kaynak": "Slayt 10",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki iki fare neyi anlatır?",
+          "secenekler": [
+            "Yaz ile kışı",
+            "Anne ile babayı",
+            "Gece ile gündüzü",
+            "İki arkadaşı"
+          ],
+          "dogru": 2,
+          "aciklama": "Siyah ve beyaz fare gece ile gündüzdür.",
+          "kaynak": "Slayt 11",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki aslan neyi anlatır?",
+          "secenekler": [
+            "Eceli",
+            "Rüzgârı",
+            "Okulu",
+            "Uykuyu"
+          ],
+          "dogru": 0,
+          "aciklama": "Aslan ecele işarettir; inanan için bahçeye taşıyan bir at gibidir.",
+          "kaynak": "Slayt 11",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Ağaçtaki meyveler neyi anlatır?",
+          "secenekler": [
+            "Kitapları",
+            "Dünyadaki nimetleri",
+            "Yıldızları",
+            "Oyuncakları"
+          ],
+          "dogru": 1,
+          "aciklama": "Bunlar numunedir, asılları cennettedir.",
+          "kaynak": "Slayt 11",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kuyunun sırrını açan anahtar neydi?",
+          "secenekler": [
+            "Altın",
+            "Kuvvet",
+            "İman",
+            "Hız"
+          ],
+          "dogru": 2,
+          "aciklama": "Anahtar “Yâ Allah, lâ ilâhe illallah” demekti.",
+          "kaynak": "Slayt 13",
+          "zorluk": 1
+        },
+        {
+          "tur": "dogru_yanlis",
+          "soru": "İki kardeş aynı kuyuya düştü ama kuyuya farklı gözle baktı.",
+          "secenekler": [
+            "Doğru",
+            "Yanlış"
+          ],
+          "dogru": 0,
+          "aciklama": "Biri kendini yalnız sandı, öbürü misafir bildi.",
+          "kaynak": "Slayt 12",
+          "zorluk": 1
+        }
+      ]
+    },
     {
       "id": "set-yirmibirinci-soz-besinci-ikaz",
       "ad": "Yirmi Birinci Söz: Beşinci İkaz'dan Sonuna",

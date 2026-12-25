@@ -1,7 +1,15 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-18T17:20:47.584498+00:00",
+ "guncelleme": "2026-12-25T18:29:31.362426+00:00",
  "sunumlar": [
+  {
+   "id": "iki-kardes-ve-sirli-kuyu",
+   "ad": "İki Kardeş ve Sırlı Kuyu",
+   "yer": "Sözler, Sekizinci Söz · çocuklar",
+   "dosya": "iki-kardes-ve-sirli-kuyu.html",
+   "slayt": 15,
+   "tarih": "2026-12-25T18:29:31.362426+00:00"
+  },
   {
    "id": "fenler-konusuyor",
    "ad": "Fenler Konuşuyor",
