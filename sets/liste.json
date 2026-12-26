@@ -1,7 +1,1043 @@
 {
   "surum": 1,
-  "guncelleme": "2026-12-25T18:29:31.362426+00:00",
+  "guncelleme": "2026-12-26T09:01:31.390222+00:00",
   "setler": [
+    {
+      "id": "set-dergi-tek-kelimelik-anahtar",
+      "ad": "Birinci Söz: Tek Kelimelik Anahtar (Dergi)",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "Çölde rahat gezmek isteyen yolcu kimin ismini alırdı?",
+          "secenekler": [
+            "Bir kabile reisinin",
+            "Yoldaki bir haydudun",
+            "Bir tüccarın",
+            "Kendi babasının"
+          ],
+          "dogru": 0,
+          "aciklama": "Reisin ismini alan, onun korumasına girerdi.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Reisin ismini hangi yolcu aldı?",
+          "secenekler": [
+            "İkisi de",
+            "Hiçbiri",
+            "Kibirli ve inatçı olan",
+            "Alçakgönüllü olan"
+          ],
+          "dogru": 3,
+          "aciklama": "Kibirli yolcu “Benim kimseye ihtiyacım yok!” dedi.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Alçakgönüllü yolcu hayduda ne dedi?",
+          "secenekler": [
+            "“Al bütün paramı, beni bırak lütfen.”",
+            "“Ben filan reisin ismiyle gezerim.”",
+            "“Beni kimse tanımaz.”",
+            "“Ben senden çok daha güçlüyüm.”"
+          ],
+          "dogru": 1,
+          "aciklama": "Haydut bu ismi duyunca kaçıp gitti.",
+          "kaynak": "Dergi, sayfa 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kibirli yolcunun yolculuğu nasıl geçti?",
+          "secenekler": [
+            "Hep titredi, bir şeyler istedi",
+            "Hiç yorulmadan varıverdi",
+            "Atla gezdi",
+            "Her çadırda ikram gördü, sevindi"
+          ],
+          "dogru": 0,
+          "aciklama": "Hem yoruldu hem üzüldü.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki çöl aslında neresiymiş?",
+          "secenekler": [
+            "Ay",
+            "Okulumuz",
+            "Cennet",
+            "Dünyamız"
+          ],
+          "dogru": 3,
+          "aciklama": "O yolcu da biziz.",
+          "kaynak": "Dergi, sayfa 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Bu dünyanın gerçek Sahibinin adını nasıl anarız?",
+          "secenekler": [
+            "Bismillah diyerek",
+            "Hızlı koşarak",
+            "El sallayarak",
+            "Susup bekleyerek"
+          ],
+          "dogru": 0,
+          "aciklama": "Bismillah, Allah’ın adıyla başlamaktır.",
+          "kaynak": "Dergi, sayfa 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Asker koca şehri nasıl çalıştırabiliyor?",
+          "secenekler": [
+            "Kendi kuvveti yettiği için",
+            "Devlet adına konuştuğu için",
+            "Çok parası olduğu için",
+            "Çok uzun boylu olduğu için"
+          ],
+          "dogru": 1,
+          "aciklama": "Gücü kendinden değil, devletten gelir.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Minicik tohum neyi başında taşır?",
+          "secenekler": [
+            "Bir kuş yuvasını",
+            "Bir avuç toprağı",
+            "Koca bir ağacı",
+            "Bir bulutu"
+          ],
+          "dogru": 2,
+          "aciklama": "Tohum da hâl diliyle Bismillah der.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Bize sütü gönderen, Rezzak olan kimdir?",
+          "secenekler": [
+            "Çoban",
+            "Manav",
+            "Allah",
+            "İnek"
+          ],
+          "dogru": 2,
+          "aciklama": "Hayvanlar, Rezzak olan Allah’ın süt çeşmeleridir.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Yemeğin sonunda Elhamdülillah demek nedir?",
+          "secenekler": [
+            "Fikir",
+            "Şükür",
+            "Sabır",
+            "Zikir"
+          ],
+          "dogru": 1,
+          "aciklama": "Başta Bismillah zikir, ortada düşünmek fikir, sonda Elhamdülillah şükürdür.",
+          "kaynak": "Dergi, sayfa 10",
+          "zorluk": 1
+        }
+      ]
+    },
+    {
+      "id": "set-dergi-ayni-yer-iki-bakis",
+      "ad": "İkinci Söz: Aynı Yer, İki Bakış (Dergi)",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "İki adam niçin yola çıkmıştı?",
+          "secenekler": [
+            "Okula gitmek için",
+            "Gezmek ve ticaret yapmak için",
+            "Savaşa katılmak için",
+            "Kayıp bir hazineyi aramak için"
+          ],
+          "dogru": 1,
+          "aciklama": "Hem keyif hem ticaret için yola çıktılar.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kötümser adam memleketi neye benzetti?",
+          "secenekler": [
+            "Bir pazara",
+            "Bir yas evine",
+            "Bir bayram yerine",
+            "Bir çiçek bahçesine"
+          ],
+          "dogru": 1,
+          "aciklama": "Nereye baksa ağlayanlar gördü.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Güzel bakan adam aynı memlekette ne gördü?",
+          "secenekler": [
+            "Bomboş sokaklar",
+            "Korkunç yabancılar",
+            "Büyük bir kavga",
+            "Bir şenlik"
+          ],
+          "dogru": 3,
+          "aciklama": "Herkes Allah’ı anıyor, şükrediyordu.",
+          "kaynak": "Dergi, sayfa 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "İkisi aynı yeri niçin farklı gördü?",
+          "secenekler": [
+            "Biri gece, biri gündüz geldiği için",
+            "Başka şehirlere gittikleri için",
+            "Biri gözlük taktığı için",
+            "Kalpleri farklı olduğu için"
+          ],
+          "dogru": 3,
+          "aciklama": "Fark dışarıda değil, bakan kalpteydi.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Güzel bakan adam arkadaşına ne öğüt verdi?",
+          "secenekler": [
+            "“Kalbini temizle.”",
+            "“Gözlerini kapat, hiç bakma.”",
+            "“Hemen buradan kaçıp git.”",
+            "“Kimseyle konuşma.”"
+          ],
+          "dogru": 0,
+          "aciklama": "Kalp temizlenince gözdeki perde kalkar.",
+          "kaynak": "Dergi, sayfa 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kötümser adam sonunda ne yaptı?",
+          "secenekler": [
+            "Pişman olup teşekkür etti",
+            "Küsüp evine geri döndü",
+            "Uyuyakaldı",
+            "Arkadaşına çok kızdı, bağırdı"
+          ],
+          "dogru": 0,
+          "aciklama": "Meğer her yer bayrammış!",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki memleket neyi anlatıyor?",
+          "secenekler": [
+            "Gökyüzünü",
+            "Dünyamızı",
+            "Bir köyü",
+            "Denizi"
+          ],
+          "dogru": 1,
+          "aciklama": "Mümin dünyayı bir bayram yeri gibi görür.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Mümine göre dünyaya gelen canlı neye benzer?",
+          "secenekler": [
+            "Yolunu kaybeden bir yolcuya",
+            "Sahipsiz bir yabancıya",
+            "Vazifesine gelen bir askere",
+            "Kaybolmuş bir oyuncağa"
+          ],
+          "dogru": 2,
+          "aciklama": "Vazifesi biten de sevinçle terhise gider.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "İman kalbimizde neyin çekirdeğini taşır?",
+          "secenekler": [
+            "Acı meyveli bir ağacın",
+            "Bir taşın",
+            "Bir cennet ağacının",
+            "Bir kaktüsün"
+          ],
+          "dogru": 2,
+          "aciklama": "İman cennet ağacının çekirdeği gibidir.",
+          "kaynak": "Dergi, sayfa 9",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Güzel gören gözün arkasında ne varmış?",
+          "secenekler": [
+            "İman nuru",
+            "Büyük bir servet",
+            "Uzun bir uyku",
+            "Kara cam"
+          ],
+          "dogru": 0,
+          "aciklama": "Dergide toplanan harfler de bunu yazar.",
+          "kaynak": "Dergi, sayfa 10",
+          "zorluk": 1
+        }
+      ]
+    },
+    {
+      "id": "set-dergi-iki-asker-iki-yol",
+      "ad": "Üçüncü Söz: İki Asker, İki Yol (Dergi)",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "İki asker nereye gitmek için emir aldı?",
+          "secenekler": [
+            "Bir mağaraya",
+            "Kendi evlerine",
+            "Uzak bir şehre",
+            "Issız bir adaya"
+          ],
+          "dogru": 2,
+          "aciklama": "Beraber yürürken yol ikiye ayrıldı.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Sağ yolda on yolcudan kaçı büyük kazanç bulur?",
+          "secenekler": [
+            "Dokuzu",
+            "Beşi",
+            "Üçü",
+            "Yalnız biri"
+          ],
+          "dogru": 0,
+          "aciklama": "Sol yolda ise on yolcudan dokuzu zarar görür.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Sağ yolun ve sol yolun uzunluğu nasıldı?",
+          "secenekler": [
+            "Aynıydı",
+            "Kimse bilmiyordu",
+            "Sol yol daha uzundu",
+            "Sağ yol daha uzundu"
+          ],
+          "dogru": 0,
+          "aciklama": "Uzunlukları bir, sonları çok farklıydı.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Sağ yoldan giden asker ne taşıyordu?",
+          "secenekler": [
+            "Hiçbir şey",
+            "Çanta ve silah",
+            "Şemsiye ve top",
+            "Altın ve gümüş"
+          ],
+          "dogru": 1,
+          "aciklama": "Sol yolda çanta yoktu, kolay görünürdü.",
+          "kaynak": "Dergi, sayfa 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Çantalı askerin kalbi nasıldı?",
+          "secenekler": [
+            "Korku ve dert dolu",
+            "Taş gibi ağır",
+            "Kuş gibi hafif",
+            "Kırgın"
+          ],
+          "dogru": 2,
+          "aciklama": "Sırtı biraz ağır ama kalbi hafifti.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Sol yoldan giden askerin hâli nasıldı?",
+          "secenekler": [
+            "Hep güler, şarkı söylerdi",
+            "Her şeyden korkar, titrerdi",
+            "Hiçbir şeye muhtaç olmazdı",
+            "Çok cesurdu"
+          ],
+          "dogru": 1,
+          "aciklama": "Sırtı hafif ama kalbi ağırdı.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Şehirde ödülü kim aldı?",
+          "secenekler": [
+            "Çantasız yoldan giden asker",
+            "Hiç kimse",
+            "Yol gösteren adam",
+            "Vazifesini yapan asker"
+          ],
+          "dogru": 3,
+          "aciklama": "Öbürü mahcup oldu.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Çanta ile silah neyi anlatıyor?",
+          "secenekler": [
+            "İbadet ve takvayı",
+            "Oyun ve eğlenceyi",
+            "Para ve malı",
+            "Uyku ve yemeği"
+          ],
+          "dogru": 0,
+          "aciklama": "Taşıması kolay, faydası büyüktür.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki yol neyi anlatıyor?",
+          "secenekler": [
+            "Okulumuzun yolunu",
+            "Hayat yolumuzu",
+            "Köy yolunu",
+            "Deniz yolunu"
+          ],
+          "dogru": 1,
+          "aciklama": "Bu yol âhirete kadar gider.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Cesaret nereden gelir?",
+          "secenekler": [
+            "Uzun boydan",
+            "Kalabalıktan",
+            "Paradan",
+            "İmandan"
+          ],
+          "dogru": 3,
+          "aciklama": "Kalbi nurlu insan kuyruklu yıldızdan bile korkmaz.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        }
+      ]
+    },
+    {
+      "id": "set-dergi-yirmi-dort-altin",
+      "ad": "Dördüncü Söz: Yirmi Dört Altın (Dergi)",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "Hükümdar her hizmetçiye kaç altın verdi?",
+          "secenekler": [
+            "Yirmi sekiz",
+            "On iki",
+            "Yirmi dört",
+            "Yüz"
+          ],
+          "dogru": 2,
+          "aciklama": "Yol ve bilet masrafı içindi.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Güzel çiftlik ne kadar uzaktaydı?",
+          "secenekler": [
+            "On yıllık yolda",
+            "İki aylık yolda",
+            "İki günlük yolda",
+            "Bir saatlik yolda"
+          ],
+          "dogru": 1,
+          "aciklama": "Bir günlük mesafede de istasyon vardı.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "İstasyon ne kadar uzaktaydı?",
+          "secenekler": [
+            "Bir günlük mesafede",
+            "Bir yıllık mesafede",
+            "Bir aylık mesafede",
+            "İki aylık mesafede"
+          ],
+          "dogru": 0,
+          "aciklama": "Oradan araba, gemi, tren, uçak kalkardı.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Birinci hizmetçi yolda ne yaptı?",
+          "secenekler": [
+            "Bütün gün uyudu",
+            "Bütün altınlarını kaybetti",
+            "Yoldan geri döndü",
+            "Güzel bir ticaret yaptı"
+          ],
+          "dogru": 3,
+          "aciklama": "Sermayesi çoğaldıkça çoğaldı.",
+          "kaynak": "Dergi, sayfa 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "İkinci hizmetçi istasyona kadar kaç altın savurdu?",
+          "secenekler": [
+            "Yirmi dört",
+            "Üç",
+            "Yirmi üç",
+            "On"
+          ],
+          "dogru": 2,
+          "aciklama": "Elinde tek bir altın kaldı.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Arkadaşı son altınla ne almasını söyledi?",
+          "secenekler": [
+            "Bir şeker",
+            "Bir bilet",
+            "Bir at",
+            "Bir oyuncak"
+          ],
+          "dogru": 1,
+          "aciklama": "Yoksa çölü aç ve yayan geçecekti.",
+          "kaynak": "Dergi, sayfa 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Yirmi dört altın neyi anlatıyor?",
+          "secenekler": [
+            "Bir günün saatlerini",
+            "Bir kitabın sayfalarını",
+            "Bir ayın günlerini",
+            "Bir sınıfın çocuklarını"
+          ],
+          "dogru": 0,
+          "aciklama": "Her gün bize yirmi dört saat verilir.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Bilet neyi anlatıyor?",
+          "secenekler": [
+            "Okulu",
+            "Namazı",
+            "Uykuyu",
+            "Parayı"
+          ],
+          "dogru": 1,
+          "aciklama": "Uzun yolu kolay eden bilet namazdır.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Beş vakit namaz abdestle birlikte ne kadar sürer?",
+          "secenekler": [
+            "Yirmi üç saat",
+            "Beş saat",
+            "On saat",
+            "Bir saat"
+          ],
+          "dogru": 3,
+          "aciklama": "Yirmi üç saat yine bize kalır.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Namaz kılanın güzel niyetle yaptığı helal işler ne olur?",
+          "secenekler": [
+            "İbadet sayılır",
+            "Oyuna dönüşür",
+            "Hiçbir işe yaramaz",
+            "Unutulur gider"
+          ],
+          "dogru": 0,
+          "aciklama": "Böylece bütün gün altın olur.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        }
+      ]
+    },
+    {
+      "id": "set-dergi-talimdeki-asker",
+      "ad": "Beşinci Söz: Talimdeki Asker (Dergi)",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "Acemi askerin aklı fikri neredeydi?",
+          "secenekler": [
+            "Midesinde",
+            "Talimde",
+            "Atında",
+            "Kitaplarda"
+          ],
+          "dogru": 0,
+          "aciklama": "Öbürü vazifesini çok iyi bilirdi.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Askeri beslemek ve giydirmek kimin işidir?",
+          "secenekler": [
+            "Çarşıdaki satıcının",
+            "Padişahın",
+            "Yolcuların",
+            "Acemi askerin"
+          ],
+          "dogru": 1,
+          "aciklama": "Vazifeli asker bunu bilir, yiyeceğini dert etmezdi.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kazan kaynatan asker “Ne yapıyorsun?” diyene ne derdi?",
+          "secenekler": [
+            "“Canım sıkıldı, oynuyorum.”",
+            "“Devletin işini görüyorum.”",
+            "“Çarşıya gidiyorum ben.”",
+            "“Karnım için çalışıyorum.”"
+          ],
+          "dogru": 1,
+          "aciklama": "Karnı için değil, vazife için çalışırdı.",
+          "kaynak": "Dergi, sayfa 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Acemi asker talimi bırakıp nereye kaçtı?",
+          "secenekler": [
+            "Denize",
+            "Kışlaya",
+            "Çarşıya",
+            "Ormana"
+          ],
+          "dogru": 2,
+          "aciklama": "Taburdaki yeri bomboş kaldı.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Arkadaşına göre acemi askerin asıl vazifesi neydi?",
+          "secenekler": [
+            "Alışveriş",
+            "Yemek aramak",
+            "Uyumak",
+            "Talim"
+          ],
+          "dogru": 3,
+          "aciklama": "Padişah onu aç bırakmazdı.",
+          "kaynak": "Dergi, sayfa 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Talim neyi anlatıyor?",
+          "secenekler": [
+            "Uykuyu",
+            "Yemeği, en başta ekmeği",
+            "Oyunu, en başta futbolu",
+            "İbadeti, en başta namazı"
+          ],
+          "dogru": 3,
+          "aciklama": "Tabur da Müslümanlardır.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki savaş neye karşıdır?",
+          "secenekler": [
+            "Ormandaki hayvanlara",
+            "Nefsin kötü isteklerine",
+            "Komşu köyün çocuklarına",
+            "Rüzgâra"
+          ],
+          "dogru": 1,
+          "aciklama": "Nefsin ve şeytanın kötü isteklerine “Hayır!” diyebilmektir.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Güçsüz yavruları besleyen kimdir?",
+          "secenekler": [
+            "Merhametli Rabbimiz",
+            "Kendi büyük güçleri",
+            "Rüzgâr",
+            "Kurnaz tilki"
+          ],
+          "dogru": 0,
+          "aciklama": "En güzel rızık onlara gelir.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hangisi kurnaz olduğu hâlde zayıf kalır?",
+          "secenekler": [
+            "Tilki",
+            "Kuzu",
+            "Kuş yavrusu",
+            "Balık"
+          ],
+          "dogru": 0,
+          "aciklama": "Rızık kurnazlıkla değil, Allah’ın ihsanıyla gelir.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Vazifemizi yapıp rızkımızı Rabbimizden beklemeye ne denir?",
+          "secenekler": [
+            "Tembellik",
+            "Acelecilik",
+            "Tevekkül",
+            "Kurnazlık"
+          ],
+          "dogru": 2,
+          "aciklama": "Namazdan sonra çalışmak da ibadettir.",
+          "kaynak": "Dergi, sayfa 10",
+          "zorluk": 1
+        }
+      ]
+    },
+    {
+      "id": "set-dergi-buyuk-emanet",
+      "ad": "Altıncı Söz: Büyük Emanet (Dergi)",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "Çiftlikler aslında kimindi?",
+          "secenekler": [
+            "Akıllı adamın",
+            "Komşuların",
+            "Kibirli adamın",
+            "Padişahın"
+          ],
+          "dogru": 3,
+          "aciklama": "İki adamda sadece emanetti.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Emanet verildiği sırada ne çıktı?",
+          "secenekler": [
+            "Gökkuşağı",
+            "Bayram ve şenlik",
+            "Bir at yarışı",
+            "Savaş ve fırtına"
+          ],
+          "dogru": 3,
+          "aciklama": "Hiçbir şey yerinde duramıyordu.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Padişah fermanında ne istedi?",
+          "secenekler": [
+            "“Çiftliği hemen yıkın gitsin.”",
+            "“Emanetimi bana satın.”",
+            "“Buradan gidin.”",
+            "“Bana yeni bir ev yapın.”"
+          ],
+          "dogru": 1,
+          "aciklama": "Karşılığında büyük bir fiyat verecekti.",
+          "kaynak": "Dergi, sayfa 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Akıllı adam ne cevap verdi?",
+          "secenekler": [
+            "“Baş üstüne! Çok teşekkür ederim.”",
+            "“Biraz düşüneyim.”",
+            "“Önce paramı isterim.”",
+            "“Padişah kimdir? Mülkümü satmam!”"
+          ],
+          "dogru": 0,
+          "aciklama": "Emaneti hemen sahibine sattı.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Emaneti satmayan adama ne oldu?",
+          "secenekler": [
+            "Çok zengin oldu",
+            "Padişah oldu",
+            "Her şeyini kaybetti",
+            "Güzel saraya yerleşti"
+          ],
+          "dogru": 2,
+          "aciklama": "Bir de cezasını yüklendi.",
+          "kaynak": "Dergi, sayfa 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki çiftlik neyi anlatıyor?",
+          "secenekler": [
+            "Bedenimizi, hayatımızı",
+            "Oyuncaklarımızı",
+            "Köydeki büyük bir tarlayı",
+            "Bir masal ülkesini"
+          ],
+          "dogru": 0,
+          "aciklama": "Bize Allah’ın emanetidir.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki ferman neyi anlatıyor?",
+          "secenekler": [
+            "Kur’an’ı",
+            "Gazeteyi",
+            "Bir haritayı",
+            "Bir şiiri"
+          ],
+          "dogru": 0,
+          "aciklama": "Onu getiren Peygamber Efendimizdir.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Gözünü Allah için kullanan neye benzer?",
+          "secenekler": [
+            "Yuvasız bir kuşa",
+            "Karanlıkta uçan yarasaya",
+            "Çiçeklerde gezen arıya",
+            "Yorgun bir karıncaya"
+          ],
+          "dogru": 2,
+          "aciklama": "Kâinat kitabını okuyan bir okuyucu olur.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Aklını Allah hesabına çalıştırırsan ne olur?",
+          "secenekler": [
+            "Paslı bir çivi",
+            "Hazineler açan bir anahtar",
+            "Boş bir sandık",
+            "Taşıması zor, ağır bir yük"
+          ],
+          "dogru": 1,
+          "aciklama": "Rahmet hazinelerini açar.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Emaneti sahibine satmakta kaç kâr var?",
+          "secenekler": [
+            "Üç",
+            "Beş",
+            "Bir",
+            "On"
+          ],
+          "dogru": 1,
+          "aciklama": "Birinin fiyatı da cennettir.",
+          "kaynak": "Dergi, sayfa 9",
+          "zorluk": 1
+        }
+      ]
+    },
+    {
+      "id": "set-dergi-aslan-salincak-ve-iki-tilsim",
+      "ad": "Yedinci Söz: Aslan, Salıncak ve İki Tılsım (Dergi)",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "Askerin arkasında ne vardı?",
+          "secenekler": [
+            "Bir gemi",
+            "Bir kedi",
+            "Bir aslan",
+            "Bir at"
+          ],
+          "dogru": 2,
+          "aciklama": "Önünde de ürkütücü bir direk vardı.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Nurlu zat askere ne dedi?",
+          "secenekler": [
+            "“Hemen kaç buradan!”",
+            "“Bileti yırt at.”",
+            "“Sana yardım edemem ki.”",
+            "“Sakın ümitsiz olma!”"
+          ],
+          "dogru": 3,
+          "aciklama": "Ona tılsım, ilaç ve bilet verdi.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Nurlu zat askere neler verdi?",
+          "secenekler": [
+            "Bir çanta dolusu yiyecek",
+            "Bir kılıç, bir at ve iki kalkan",
+            "İki tılsım, iki ilaç, bir bilet",
+            "Üç altın, bir harita"
+          ],
+          "dogru": 2,
+          "aciklama": "Güzelce kullanan kurtulurdu.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Aslan tılsımla neye dönüştü?",
+          "secenekler": [
+            "Bir balığa",
+            "Uysal bir ata",
+            "Bir ağaca",
+            "Küçük bir kuşa"
+          ],
+          "dogru": 1,
+          "aciklama": "Onu güzel bir yere taşıyacaktı.",
+          "kaynak": "Dergi, sayfa 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Korkunç direk neye dönüştü?",
+          "secenekler": [
+            "Köprüye",
+            "Merdivene",
+            "Kapıya",
+            "Salıncağa"
+          ],
+          "dogru": 3,
+          "aciklama": "Korku gitti, seyir keyfi geldi.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "İki yara ilaçlarla neye döndü?",
+          "secenekler": [
+            "İki güle",
+            "İki yıldıza",
+            "İki taşa",
+            "İki altına"
+          ],
+          "dogru": 0,
+          "aciklama": "İlaçlar sabır ve tevekkül ile şükür ve duadır.",
+          "kaynak": "Dergi, sayfa 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Bilet neyi anlatıyor?",
+          "secenekler": [
+            "Namazı",
+            "Oyunu",
+            "Uykuyu",
+            "Parayı"
+          ],
+          "dogru": 0,
+          "aciklama": "Bir yıllık yolu bir günde geçirir.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Aldatıcı adam ne istedi?",
+          "secenekler": [
+            "Atına iyi bakmasını",
+            "Biletini yırtıp eğlenmesini",
+            "Yaralarını sarmasını",
+            "Namazını hiç kaçırmamasını"
+          ],
+          "dogru": 1,
+          "aciklama": "Asker onu dinlemedi.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "İki tılsım nedir?",
+          "secenekler": [
+            "Altına ve gümüşe sahip olmak",
+            "Allah’a ve âhirete iman",
+            "Güç ve kuvvet",
+            "Şans ve talih"
+          ],
+          "dogru": 1,
+          "aciklama": "İmanı olan korkmaz.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "İnanan için ölüm neye benzer?",
+          "secenekler": [
+            "Cennete götüren bir bineğe",
+            "Kırık bir köprüye",
+            "Sonu olmayan bir karanlığa",
+            "Kapısı kapalı bir odaya"
+          ],
+          "dogru": 0,
+          "aciklama": "İnanan için ölüm korkunç değildir.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        }
+      ]
+    },
     {
       "id": "set-iki-kardes-ve-sirli-kuyu",
       "ad": "İki Kardeş ve Sırlı Kuyu",

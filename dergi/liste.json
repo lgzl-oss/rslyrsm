@@ -1,0 +1,69 @@
+{
+ "surum": 1,
+ "guncelleme": "2026-12-26T09:00:05.683320+00:00",
+ "dergiler": [
+  {
+   "id": "tek-kelimelik-anahtar",
+   "ad": "Tek Kelimelik Anahtar",
+   "yer": "Birinci Söz",
+   "ozet": "Bismillah ve çöldeki iki yolcu",
+   "dosya": "tek-kelimelik-anahtar.html",
+   "kapak": "tek-kelimelik-anahtar.webp",
+   "sayfa": 12
+  },
+  {
+   "id": "ayni-yer-iki-bakis",
+   "ad": "Aynı Yer, İki Bakış",
+   "yer": "İkinci Söz",
+   "ozet": "Kara camın ardındaki bayram yeri",
+   "dosya": "ayni-yer-iki-bakis.html",
+   "kapak": "ayni-yer-iki-bakis.webp",
+   "sayfa": 10
+  },
+  {
+   "id": "iki-asker-iki-yol",
+   "ad": "İki Asker, İki Yol",
+   "yer": "Üçüncü Söz",
+   "ozet": "Çantalı yol mu, çantasız yol mu?",
+   "dosya": "iki-asker-iki-yol.html",
+   "kapak": "iki-asker-iki-yol.webp",
+   "sayfa": 10
+  },
+  {
+   "id": "yirmi-dort-altin",
+   "ad": "Yirmi Dört Altın",
+   "yer": "Dördüncü Söz",
+   "ozet": "Son altınla alınan bilet",
+   "dosya": "yirmi-dort-altin.html",
+   "kapak": "yirmi-dort-altin.webp",
+   "sayfa": 9
+  },
+  {
+   "id": "talimdeki-asker",
+   "ad": "Talimdeki Asker",
+   "yer": "Beşinci Söz",
+   "ozet": "Vazifesini bilen asker ile acemi asker",
+   "dosya": "talimdeki-asker.html",
+   "kapak": "talimdeki-asker.webp",
+   "sayfa": 10
+  },
+  {
+   "id": "buyuk-emanet",
+   "ad": "Büyük Emanet",
+   "yer": "Altıncı Söz",
+   "ozet": "Padişahın emanet ettiği çiftlik",
+   "dosya": "buyuk-emanet.html",
+   "kapak": "buyuk-emanet.webp",
+   "sayfa": 10
+  },
+  {
+   "id": "aslan-salincak-ve-iki-tilsim",
+   "ad": "Aslan, Salıncak ve İki Tılsım",
+   "yer": "Yedinci Söz",
+   "ozet": "Aslan ata, direk salıncağa dönüşür",
+   "dosya": "aslan-salincak-ve-iki-tilsim.html",
+   "kapak": "aslan-salincak-ve-iki-tilsim.webp",
+   "sayfa": 10
+  }
+ ]
+}
