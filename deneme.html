@@ -19,11 +19,15 @@
   --varak:#d9b45a; --varak-koyu:#a8873a;
   --firuze:#1f9e9a; --mercan:#d0533f; --kobalt:#3b63c9; --safran:#d39a1e;
   --iyi:#3fbf7a; --kotu:#e0675a;
-  --f-baslik:"NurOsm","Alegreya", "Iowan Old Style", Georgia, serif;
-  --f-govde:"NurOsm","Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-baslik:"Alegreya","NurLatin","NurOsm", "Iowan Old Style", Georgia, serif;
+  --f-govde:"NurLatin","NurOsm","Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
   color-scheme:dark;
 }
 /* Osmanlıca harfler Hüsrev hattıyla (e-Kalem); yalnız Arap harfli yazılarda devreye girer */
+/* iPhone satır ölçüsünü listedeki ilk yazı tipinden alır; Osmanlıca hat başta olunca rakam ve yazılar aşağı kayıyordu.
+   Bu yüzden başa yalnız Latin harfli Rubik konur, Arap harfleri yine NurOsm'dan gelir. */
+@font-face{font-family:"NurLatin";src:url("yazi/rubik-latin.woff2") format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215}
+@font-face{font-family:"NurLatin";src:url("yazi/rubik-latin-ext.woff2") format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+20, U+A0, U+100-130, U+132-151, U+154-161, U+164-17F, U+192, U+1FC-1FF, U+218-21B, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20AA, U+20AE, U+20B4, U+20B8-20B9, U+20BD}
 @font-face{font-family:"NurOsm";src:url("lugat/husrev.woff") format("woff");font-display:block;unicode-range:U+0600-06FF,U+200C-200D;size-adjust:150%}
 *,*::before,*::after{box-sizing:border-box}
 .kat-rozet{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;font:700 13px var(--f-govde);letter-spacing:.04em;color:#1b1030;background:linear-gradient(180deg,#ffd77a,#f0a51e);box-shadow:0 0 18px rgba(240,165,30,.45)}
@@ -178,7 +182,7 @@ input[type=file]::file-selector-button{font:600 .95rem var(--f-govde);border-rad
 .hazir-sahne{display:grid;justify-items:center;text-align:center;gap:10px;padding-block:24px}
 .ilk .hazir-sahne > *:not(.sayi-kutu){animation:serit .6s cubic-bezier(.2,1,.3,1) both}
 .sayi-kutu{position:relative;display:grid;place-items:center;min-height:220px;width:100%}
-.buyuk-sayi{font:800 clamp(6rem,24vw,11rem)/1 var(--f-baslik);color:var(--varak);animation:pat .9s cubic-bezier(.2,1.4,.4,1) both}
+.buyuk-sayi{font:800 clamp(6rem,24vw,11rem)/1 var(--f-baslik);font-variant-numeric:lining-nums;color:var(--varak);animation:pat .9s cubic-bezier(.2,1.4,.4,1) both}
 @keyframes pat{0%{transform:scale(2.3);opacity:0}35%{opacity:1}100%{transform:scale(1);opacity:1}}
 .halka{position:absolute;width:230px;height:230px;border-radius:50%;border:3px solid var(--varak);animation:halka 1s ease-out both;pointer-events:none}
 @keyframes halka{from{transform:scale(.3);opacity:.9}to{transform:scale(1.6);opacity:0}}
