@@ -1,12 +1,12 @@
 {
   "surum": 1,
-  "guncelleme": "2026-12-26T09:01:31.390222+00:00",
+  "guncelleme": "2026-12-29T18:28:35.276345+00:00",
   "setler": [
     {
       "id": "set-dergi-tek-kelimelik-anahtar",
       "ad": "Birinci Söz: Tek Kelimelik Anahtar (Dergi)",
       "kaynak": "Sunum",
-      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "tarih": "2026-12-29T18:28:35.276345+00:00",
       "sorular": [
         {
           "tur": "genel",
@@ -154,7 +154,7 @@
       "id": "set-dergi-ayni-yer-iki-bakis",
       "ad": "İkinci Söz: Aynı Yer, İki Bakış (Dergi)",
       "kaynak": "Sunum",
-      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "tarih": "2026-12-29T18:28:35.276345+00:00",
       "sorular": [
         {
           "tur": "genel",
@@ -302,7 +302,7 @@
       "id": "set-dergi-iki-asker-iki-yol",
       "ad": "Üçüncü Söz: İki Asker, İki Yol (Dergi)",
       "kaynak": "Sunum",
-      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "tarih": "2026-12-29T18:28:35.276345+00:00",
       "sorular": [
         {
           "tur": "genel",
@@ -450,7 +450,7 @@
       "id": "set-dergi-yirmi-dort-altin",
       "ad": "Dördüncü Söz: Yirmi Dört Altın (Dergi)",
       "kaynak": "Sunum",
-      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "tarih": "2026-12-29T18:28:35.276345+00:00",
       "sorular": [
         {
           "tur": "genel",
@@ -598,7 +598,7 @@
       "id": "set-dergi-talimdeki-asker",
       "ad": "Beşinci Söz: Talimdeki Asker (Dergi)",
       "kaynak": "Sunum",
-      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "tarih": "2026-12-29T18:28:35.276345+00:00",
       "sorular": [
         {
           "tur": "genel",
@@ -746,7 +746,7 @@
       "id": "set-dergi-buyuk-emanet",
       "ad": "Altıncı Söz: Büyük Emanet (Dergi)",
       "kaynak": "Sunum",
-      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "tarih": "2026-12-29T18:28:35.276345+00:00",
       "sorular": [
         {
           "tur": "genel",
@@ -894,7 +894,7 @@
       "id": "set-dergi-aslan-salincak-ve-iki-tilsim",
       "ad": "Yedinci Söz: Aslan, Salıncak ve İki Tılsım (Dergi)",
       "kaynak": "Sunum",
-      "tarih": "2026-12-26T09:01:31.390222+00:00",
+      "tarih": "2026-12-29T18:28:35.276345+00:00",
       "sorular": [
         {
           "tur": "genel",
@@ -1034,6 +1034,302 @@
           "dogru": 0,
           "aciklama": "İnanan için ölüm korkunç değildir.",
           "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        }
+      ]
+    },
+    {
+      "id": "set-dergi-sirli-kuyu",
+      "ad": "Sekizinci Söz: Sırlı Kuyu (Dergi)",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-29T18:28:35.276345+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "Sağ yolda kurallarla birlikte ne vardı?",
+          "secenekler": [
+            "Karanlık ve yalnızlık",
+            "Tehlike ve korku",
+            "Açlık",
+            "Emniyet ve mutluluk"
+          ],
+          "dogru": 3,
+          "aciklama": "Sol yolda ise serbestlik vardı ama tehlikeliydi.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Sol yola giden kardeşin karşısına ne çıktı?",
+          "secenekler": [
+            "Güler yüzlü bir çoban",
+            "Bir hazine",
+            "Kocaman bir aslan",
+            "Bir kervan"
+          ],
+          "dogru": 2,
+          "aciklama": "Kaçarken derin bir kuyuya düştü.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kuyudaki ağacın köklerini kim kemiriyordu?",
+          "secenekler": [
+            "İki büyük sincap",
+            "Beyaz ve siyah iki fare",
+            "Kuyunun dibindeki ejderha",
+            "Karıncalar"
+          ],
+          "dogru": 1,
+          "aciklama": "Biri gündüzü, öbürü geceyi anlatır.",
+          "kaynak": "Dergi, sayfa 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Akıllı kardeş bahçede neye bakıyordu?",
+          "secenekler": [
+            "Yalnız kendine",
+            "Her şeyin iyisine",
+            "Hiçbir şeye",
+            "Yerdeki çöplere"
+          ],
+          "dogru": 1,
+          "aciklama": "Çirkin şeylerle hiç uğraşmadı.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Akıllı kardeş kuyuda ne düşündü?",
+          "secenekler": [
+            "“Keşke uyusam.”",
+            "“Bunlar tesadüf olamaz.”",
+            "“Hepsini hemen yutayım.”",
+            "“Buradan kurtulmak imkânsız.”"
+          ],
+          "dogru": 1,
+          "aciklama": "Her şeyin arkasında bir Hâkim olduğunu anladı.",
+          "kaynak": "Dergi, sayfa 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Akıllı kardeş Rabbine sığınınca ne oldu?",
+          "secenekler": [
+            "Ağaç kırıldı",
+            "Kuyu daha da derinleşti, karardı",
+            "Kuyuda bahçeye kapı açıldı",
+            "Herkes uyuyakaldı"
+          ],
+          "dogru": 2,
+          "aciklama": "Duvar yarıldı, güzel bir bahçe göründü.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Aslan sonunda neye dönüştü?",
+          "secenekler": [
+            "Uysal bir ata",
+            "Büyük bir kuşa",
+            "Minik bir kediye",
+            "Bir taşa"
+          ],
+          "dogru": 0,
+          "aciklama": "Düşman sandığı, hizmetçisi oldu.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki kuyu neyi anlatıyor?",
+          "secenekler": [
+            "Bir şehri",
+            "Bir denizi",
+            "Bir okulu",
+            "Ömrümüzü"
+          ],
+          "dogru": 3,
+          "aciklama": "Fareler de gece ile gündüzdür.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Ağaçtaki meyveler neyi anlatıyor?",
+          "secenekler": [
+            "Dünya nimetlerini",
+            "Gökteki yıldızları",
+            "Okul kitaplarını",
+            "Oyuncakları"
+          ],
+          "dogru": 0,
+          "aciklama": "Cennet nimetlerinin küçük numuneleridir.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Nimetler bize niçin tattırılıyor?",
+          "secenekler": [
+            "Şükredip aslını isteyelim diye",
+            "Kavga edelim diye",
+            "Boşa harcayalım diye",
+            "Hiç düşünmeden hepsini yutalım diye"
+          ],
+          "dogru": 0,
+          "aciklama": "Dünya nimeti tadımlıktır.",
+          "kaynak": "Dergi, sayfa 9",
+          "zorluk": 1
+        }
+      ]
+    },
+    {
+      "id": "set-dergi-gunesin-bes-duragi",
+      "ad": "Dokuzuncu Söz: Güneşin Beş Durağı (Dergi)",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-29T18:28:35.276345+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "Beş vakit namazın sırrı neyin yolculuğunda saklıymış?",
+          "secenekler": [
+            "Güneşin",
+            "Rüzgârın",
+            "Kuşların",
+            "Bir geminin"
+          ],
+          "dogru": 0,
+          "aciklama": "Güneşi izleyerek beş vakti gezdik.",
+          "kaynak": "Dergi, sayfa 1",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hangisi namazın üç çekirdeğinden biridir?",
+          "secenekler": [
+            "Güle güle",
+            "Sübhanallah",
+            "İyi geceler",
+            "Hoş geldiniz"
+          ],
+          "dogru": 1,
+          "aciklama": "Öbürleri Elhamdülillah ve Allahu ekber.",
+          "kaynak": "Dergi, sayfa 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Sabah vakti hangi mevsime benzer?",
+          "secenekler": [
+            "Yaza",
+            "Kışa",
+            "Sonbahara",
+            "İlkbahara"
+          ],
+          "dogru": 3,
+          "aciklama": "Gün de çiçekler gibi yeni açılır.",
+          "kaynak": "Dergi, sayfa 3",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Öğle vakti neye benzer?",
+          "secenekler": [
+            "Bir rüyaya",
+            "Yaza ve gençliğe",
+            "Sonbahara ve yaşlılığa",
+            "Kışa ve geceye"
+          ],
+          "dogru": 1,
+          "aciklama": "Güneş tam tepededir.",
+          "kaynak": "Dergi, sayfa 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "İkindi vakti hangi mevsime benzer?",
+          "secenekler": [
+            "Kışa",
+            "Yaza",
+            "İlkbahara",
+            "Sonbahara"
+          ],
+          "dogru": 3,
+          "aciklama": "Güneş eğilir, gölgeler uzar.",
+          "kaynak": "Dergi, sayfa 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Akşam vakti bize neyi hatırlatır?",
+          "secenekler": [
+            "Yemek saatini",
+            "Güneşin kaybolduğunu",
+            "Her şeyin geçici olduğunu",
+            "Oyunun hiç bitmeyeceğini"
+          ],
+          "dogru": 2,
+          "aciklama": "Biz de hiç kaybolmayan Rabbimize yöneliriz.",
+          "kaynak": "Dergi, sayfa 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Yatsı vakti hangi mevsime benzer?",
+          "secenekler": [
+            "İlkbahara",
+            "Yaza",
+            "Kışa",
+            "Sonbahara"
+          ],
+          "dogru": 2,
+          "aciklama": "Karanlık her yeri örter.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Gece kılınan teheccüd namazı neye benzer?",
+          "secenekler": [
+            "Karanlıkta bir ışığa",
+            "Uzun ve yorucu bir yola",
+            "Sert bir taşa",
+            "Kapalı bir kapıya"
+          ],
+          "dogru": 0,
+          "aciklama": "Karanlıkta yolumuzu aydınlatır.",
+          "kaynak": "Dergi, sayfa 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Gecenin sabahı ve kışın baharı bize neyi hatırlatır?",
+          "secenekler": [
+            "Âhiret sabahını",
+            "Yaz yağmurlarını",
+            "Okul tatilini",
+            "Eski günleri"
+          ],
+          "dogru": 0,
+          "aciklama": "Âhiret sabahı da mutlaka gelecek.",
+          "kaynak": "Dergi, sayfa 8",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Namaz bütün ibadetlerin nesi gibidir?",
+          "secenekler": [
+            "Unutulmuş bir parçası",
+            "Nurlu bir listesi",
+            "Küçük bir oyunu",
+            "Eski bir resmi"
+          ],
+          "dogru": 1,
+          "aciklama": "Bütün ibadetleri içinde toplar.",
+          "kaynak": "Dergi, sayfa 9",
           "zorluk": 1
         }
       ]

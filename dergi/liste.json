@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-26T09:00:05.683320+00:00",
+ "guncelleme": "2026-12-29T18:28:35.111617+00:00",
  "dergiler": [
   {
    "id": "tek-kelimelik-anahtar",
@@ -9,7 +9,7 @@
    "ozet": "Bismillah ve çöldeki iki yolcu",
    "dosya": "tek-kelimelik-anahtar.html",
    "kapak": "tek-kelimelik-anahtar.webp",
-   "sayfa": 12
+   "sayfa": 13
   },
   {
    "id": "ayni-yer-iki-bakis",
@@ -18,7 +18,7 @@
    "ozet": "Kara camın ardındaki bayram yeri",
    "dosya": "ayni-yer-iki-bakis.html",
    "kapak": "ayni-yer-iki-bakis.webp",
-   "sayfa": 10
+   "sayfa": 11
   },
   {
    "id": "iki-asker-iki-yol",
@@ -27,7 +27,7 @@
    "ozet": "Çantalı yol mu, çantasız yol mu?",
    "dosya": "iki-asker-iki-yol.html",
    "kapak": "iki-asker-iki-yol.webp",
-   "sayfa": 10
+   "sayfa": 11
   },
   {
    "id": "yirmi-dort-altin",
@@ -36,7 +36,7 @@
    "ozet": "Son altınla alınan bilet",
    "dosya": "yirmi-dort-altin.html",
    "kapak": "yirmi-dort-altin.webp",
-   "sayfa": 9
+   "sayfa": 10
   },
   {
    "id": "talimdeki-asker",
@@ -45,7 +45,7 @@
    "ozet": "Vazifesini bilen asker ile acemi asker",
    "dosya": "talimdeki-asker.html",
    "kapak": "talimdeki-asker.webp",
-   "sayfa": 10
+   "sayfa": 11
   },
   {
    "id": "buyuk-emanet",
@@ -54,7 +54,7 @@
    "ozet": "Padişahın emanet ettiği çiftlik",
    "dosya": "buyuk-emanet.html",
    "kapak": "buyuk-emanet.webp",
-   "sayfa": 10
+   "sayfa": 11
   },
   {
    "id": "aslan-salincak-ve-iki-tilsim",
@@ -63,7 +63,25 @@
    "ozet": "Aslan ata, direk salıncağa dönüşür",
    "dosya": "aslan-salincak-ve-iki-tilsim.html",
    "kapak": "aslan-salincak-ve-iki-tilsim.webp",
-   "sayfa": 10
+   "sayfa": 11
+  },
+  {
+   "id": "sirli-kuyu",
+   "ad": "Sırlı Kuyu",
+   "yer": "Sekizinci Söz",
+   "ozet": "Güzel düşünen kardeşe açılan kapı",
+   "dosya": "sirli-kuyu.html",
+   "kapak": "sirli-kuyu.webp",
+   "sayfa": 11
+  },
+  {
+   "id": "gunesin-bes-duragi",
+   "ad": "Güneşin Beş Durağı",
+   "yer": "Dokuzuncu Söz",
+   "ozet": "Güneşin peşinden beş vakit namaz",
+   "dosya": "gunesin-bes-duragi.html",
+   "kapak": "gunesin-bes-duragi.webp",
+   "sayfa": 11
   }
  ]
 }
