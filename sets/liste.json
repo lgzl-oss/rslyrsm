@@ -1,7 +1,309 @@
 {
   "surum": 1,
-  "guncelleme": "2026-12-29T18:28:35.276345+00:00",
+  "guncelleme": "2026-12-30T13:44:44.302064+00:00",
   "setler": [
+    {
+      "id": "set-buz-parcasi-ve-kevser-havuzu",
+      "ad": "Buz Parçası ve Kevser Havuzu",
+      "kaynak": "Sunum",
+      "tarih": "2026-12-30T13:44:44.302064+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "İhlası kıran ikinci mâninin kaynağı nedir?",
+          "secenekler": [
+            "Hubb-u câh, yani makam ve itibar sevgisi",
+            "Korku ve tama'",
+            "Tembellik ve rahatlık sevgisi",
+            "Maddi menfaat rekabeti"
+          ],
+          "dogru": 0,
+          "aciklama": "İkinci mâni hubb-u câhtan gelen şöhret-perestliktir.",
+          "kaynak": "Slayt 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "cumle_tamamlama",
+          "soru": "\"…şan ve şeref ___ altında teveccüh-ü âmmeyi kazanmak…\"",
+          "secenekler": [
+            "makamı",
+            "perdesi",
+            "kapısı",
+            "yolu"
+          ],
+          "dogru": 1,
+          "aciklama": "Bu istek açıkça değil, şan ve şeref perdesi altında gelir.",
+          "kaynak": "Slayt 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "kelime_anlami",
+          "soru": "\"Teveccüh-ü âmme\" ne demektir?",
+          "secenekler": [
+            "Kardeşler arası yardımlaşma",
+            "Halkın yönelişi, rağbeti",
+            "Gizli şirk",
+            "Nefsin arzusu"
+          ],
+          "dogru": 1,
+          "aciklama": "Teveccüh yönelmek, âmme halk demektir.",
+          "kaynak": "Slayt 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "kelime_anlami",
+          "soru": "\"Hodfürûş\" kelimesinin anlamı nedir?",
+          "secenekler": [
+            "Korkudan susan",
+            "Kardeşine yardım eden",
+            "Kendini satan, kendini beğendirmeye çalışan",
+            "Kendini feda eden"
+          ],
+          "dogru": 2,
+          "aciklama": "Hod kendi, fürûş satan demektir.",
+          "kaynak": "Slayt 6",
+          "zorluk": 2
+        },
+        {
+          "tur": "kelime_anlami",
+          "soru": "\"Câh\" kelimesi ne anlama gelir?",
+          "secenekler": [
+            "Makam, mevki, itibar",
+            "Sevgi",
+            "Rızık",
+            "Korku"
+          ],
+          "dogru": 0,
+          "aciklama": "Hubb sevgi, câh makam ve itibar demektir.",
+          "kaynak": "Slayt 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Risaleye göre şöhret sevgisi hangi şeye kapı açar?",
+          "secenekler": [
+            "Maddi menfaat rekabetine",
+            "Bid'a rüzgârlarına",
+            "Korku ve tama'a",
+            "Şirk-i hafî denilen riyakârlığa"
+          ],
+          "dogru": 3,
+          "aciklama": "\"Şirk-i hafî\" tabir edilen riyakârlığa, hodfüruşluğa kapı açar.",
+          "kaynak": "Slayt 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Ahmed b. Hanbel'in Müsned'indeki hadise göre küçük şirk nedir?",
+          "secenekler": [
+            "Gıybet",
+            "Riya",
+            "Tama'",
+            "Haset"
+          ],
+          "dogru": 1,
+          "aciklama": "\"Küçük şirk nedir?\" sorusuna \"Riyadır\" buyrulmuştur.",
+          "kaynak": "Slayt 9",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Kehf Sûresi 110. âyete göre Rabbine kavuşmayı uman ne yapmalıdır?",
+          "secenekler": [
+            "Salih amel işlemeli ve ibadette kimseyi ortak koşmamalı",
+            "Halkın teveccühünü kazanmalı",
+            "Yalnızca dua etmeli",
+            "Hizmeti bırakıp uzlete çekilmeli"
+          ],
+          "dogru": 0,
+          "aciklama": "Âyetteki iki şart: salih amel ve ibadette şirk koşmamak.",
+          "kaynak": "Slayt 8",
+          "zorluk": 2
+        },
+        {
+          "tur": "genel",
+          "soru": "Risaleye göre Kur'an hizmetindeki mesleğimiz nedir?",
+          "secenekler": [
+            "Rekabet ve gayret",
+            "Şeyhlik ve mürşidlik",
+            "Hakikat ve uhuvvet",
+            "Şan ve şeref"
+          ],
+          "dogru": 2,
+          "aciklama": "\"Mesleğimiz hakikat ve uhuvvet olduğu…\"",
+          "kaynak": "Slayt 12",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Uhuvvetin sırrı nedir?",
+          "secenekler": [
+            "Kardeşlerin önüne geçip onlara rehberlik etmek",
+            "Şahsiyetini kardeşler içinde fâni edip onların nefislerini kendine tercih etmek",
+            "Her kardeşin kendi şerefini koruması",
+            "Makamları sıra ile paylaşmak"
+          ],
+          "dogru": 1,
+          "aciklama": "Uhuvvetin sırrı şahsiyeti kardeşler içinde fâni etmektir.",
+          "kaynak": "Slayt 12",
+          "zorluk": 2
+        },
+        {
+          "tur": "cumle_tamamlama",
+          "soru": "\"Madem kardeşlerin şerefi umumiyetle her ___ âit olabilir.\"",
+          "secenekler": [
+            "âlime",
+            "şeyhe",
+            "ferde",
+            "reise"
+          ],
+          "dogru": 2,
+          "aciklama": "Kardeşlerin şerefi her ferde aittir.",
+          "kaynak": "Slayt 13",
+          "zorluk": 2
+        },
+        {
+          "tur": "genel",
+          "soru": "Hâşiyedeki temsilde şahsiyet ve enaniyet neye benzetilir?",
+          "secenekler": [
+            "Bir damlaya",
+            "Bir kandile",
+            "Bir aynaya",
+            "Bir buz parçasına"
+          ],
+          "dogru": 3,
+          "aciklama": "Buz parçası nevindeki şahsiyet, Kevser havuzunda eritilir.",
+          "kaynak": "Slayt 14",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hâşiyeye göre bahtiyar kimdir?",
+          "secenekler": [
+            "Havuzun başında bekleyip su dağıtan",
+            "Şahsiyetini kimseye göstermeden saklayan",
+            "Buz gibi enaniyetini Kevser-i Kur'anîden süzülen havuza atıp eriten",
+            "Buzu güneşte eritip suyu içen"
+          ],
+          "dogru": 2,
+          "aciklama": "Bahtiyar odur ki şahsiyetini o havuz içine atıp eritendir.",
+          "kaynak": "Slayt 14",
+          "zorluk": 2
+        },
+        {
+          "tur": "genel",
+          "soru": "Risale \"bazen aldatıyorlar\" derken hangi dört şeyi sayar?",
+          "secenekler": [
+            "Korku, tama', haset ve kin",
+            "Nefis, heva, his ve vehim",
+            "Kalp, akıl, ruh ve vicdan",
+            "Şan, şeref, şöhret ve makam"
+          ],
+          "dogru": 1,
+          "aciklama": "Kalp, akıl ve ruh itham edilmez; nefis, heva, his ve vehim aldatır.",
+          "kaynak": "Slayt 15",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Risaleye göre şiddetli ikaz kime bakar?",
+          "secenekler": [
+            "Hizmetin kendisine",
+            "Nefis, heva, his ve vehme",
+            "Kardeşlerin ruhuna",
+            "Kalbe ve akla"
+          ],
+          "dogru": 1,
+          "aciklama": "\"Bu şiddet, nefis ve heva ve his ve vehme bakıyor.\"",
+          "kaynak": "Slayt 15",
+          "zorluk": 2
+        },
+        {
+          "tur": "genel",
+          "soru": "Mesleğimiz şeyhlik olsaydı ne olurdu?",
+          "secenekler": [
+            "Herkes eşit derecede makam sahibi olurdu",
+            "Rekabet tamamen ortadan kalkardı",
+            "Makam bir ya da sınırlı olur, birçok istidat aynı makama namzet olurdu",
+            "Bid'a rüzgârlarına karşı daha güçlü olunurdu"
+          ],
+          "dogru": 2,
+          "aciklama": "Dar makama müteaddid istidatlar namzet olur, gıptakârane hodgâmlık doğabilir.",
+          "kaynak": "Slayt 18",
+          "zorluk": 2
+        },
+        {
+          "tur": "kelime_anlami",
+          "soru": "\"Kardeş kardeşe muavin ve zahîr olur\" cümlesinde zahîr ne demektir?",
+          "secenekler": [
+            "Peder",
+            "Mürşid",
+            "Arka, destek",
+            "Rakip"
+          ],
+          "dogru": 2,
+          "aciklama": "Zahîr, zahr yani sırt kelimesinden gelir: arka, destek.",
+          "kaynak": "Slayt 19",
+          "zorluk": 2
+        },
+        {
+          "tur": "genel",
+          "soru": "Risaleye göre ehl-i tarikatın kudsî kuvvetleri neden bid'a rüzgârlarına dayanamıyor?",
+          "secenekler": [
+            "Hizmeti bırakmalarından",
+            "Sayılarının az olmasından",
+            "Kemalatlarının zayıf olmasından",
+            "Aralarındaki ihtilaf ve rekabet yüzünden"
+          ],
+          "dogru": 3,
+          "aciklama": "İhtilafatın ve rekabetin verdiği vahim neticeler sebebiyle.",
+          "kaynak": "Slayt 21",
+          "zorluk": 2
+        },
+        {
+          "tur": "genel",
+          "soru": "Haşr Sûresi 9. âyette anlatılan, kardeşini kendine tercih etme hâline ne denir?",
+          "secenekler": [
+            "Gıpta",
+            "Riya",
+            "Îsâr",
+            "Tama'"
+          ],
+          "dogru": 2,
+          "aciklama": "Yu'sirûn kelimesi îsâr kökündendir.",
+          "kaynak": "Slayt 22",
+          "zorluk": 2
+        },
+        {
+          "tur": "genel",
+          "soru": "İhlası kıran üçüncü mâni nedir ve nerede tafsilen izah edilmiştir?",
+          "secenekler": [
+            "Korku ve tama'; Hücumat-ı Sitte'de",
+            "Rekabet; İktisat Risalesi'nde",
+            "Korku ve tama'; Yirmi Dokuzuncu Söz'de",
+            "Hubb-u câh; Hücumat-ı Sitte'de"
+          ],
+          "dogru": 0,
+          "aciklama": "Üçüncü mâni Hücumat-ı Sitte'de tamamıyla izah edildiği için oraya havale edilir.",
+          "kaynak": "Slayt 24",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hücumat-ı Sitte'ye göre meşru rızık neyin nisbetinde gelir?",
+          "secenekler": [
+            "Acz ve iftikârın",
+            "Çalışma süresinin",
+            "İhtiyar ve iktidarın",
+            "Zekâ ve hilenin"
+          ],
+          "dogru": 0,
+          "aciklama": "Meşru rızık ihtiyar ve iktidara göre değil, acz ve iftikâr nisbetinde gelir.",
+          "kaynak": "Slayt 25",
+          "zorluk": 2
+        }
+      ]
+    },
     {
       "id": "set-dergi-tek-kelimelik-anahtar",
       "ad": "Birinci Söz: Tek Kelimelik Anahtar (Dergi)",

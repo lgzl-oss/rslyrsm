@@ -1,7 +1,15 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-25T18:29:31.362426+00:00",
+ "guncelleme": "2026-12-30T13:44:44.302064+00:00",
  "sunumlar": [
+  {
+   "id": "buz-parcasi-ve-kevser-havuzu",
+   "ad": "Buz Parçası ve Kevser Havuzu",
+   "yer": "Lem'alar, Yirmi Birinci Lem'a · İkinci ve Üçüncü Mâni",
+   "dosya": "buz-parcasi-ve-kevser-havuzu.html",
+   "slayt": 28,
+   "tarih": "2026-12-30T13:44:44.302064+00:00"
+  },
   {
    "id": "iki-kardes-ve-sirli-kuyu",
    "ad": "İki Kardeş ve Sırlı Kuyu",
