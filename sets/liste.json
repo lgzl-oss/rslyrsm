@@ -1,7 +1,155 @@
 {
   "surum": 1,
-  "guncelleme": "2026-12-30T13:44:44.302064+00:00",
+  "guncelleme": "2027-01-01T15:43:05.488624+00:00",
   "setler": [
+    {
+      "id": "set-iki-yolcu-ve-altin-bilet",
+      "ad": "İki Yolcu ve Altın Bilet",
+      "kaynak": "Sunum",
+      "tarih": "2027-01-01T15:43:05.488624+00:00",
+      "sorular": [
+        {
+          "tur": "genel",
+          "soru": "Büyük hâkim iki hizmetkârının her birine kaç altın verdi?",
+          "secenekler": [
+            "Yirmi üç",
+            "Yirmi dört",
+            "On",
+            "Yüz"
+          ],
+          "dogru": 1,
+          "aciklama": "Hâkim ikisine de eşit olarak yirmi dörder altın verdi.",
+          "kaynak": "Slayt 2",
+          "zorluk": 1
+        },
+        {
+          "tur": "kelime_anlami",
+          "soru": "\"Şimendifer\" ne demektir?",
+          "secenekler": [
+            "Tren",
+            "Gemi",
+            "At arabası",
+            "Uçak"
+          ],
+          "dogru": 0,
+          "aciklama": "Şimendifer, trenin eski adıdır.",
+          "kaynak": "Slayt 4",
+          "zorluk": 1
+        },
+        {
+          "tur": "cumle_tamamlama",
+          "soru": "Birinci yolcu öyle güzel bir ticaret yaptı ki sermayesi birden … çıktı.",
+          "secenekler": [
+            "ona",
+            "yüze",
+            "yirmi dörde",
+            "bine"
+          ],
+          "dogru": 3,
+          "aciklama": "\"Sermayesi birden bine çıkar.\"",
+          "kaynak": "Slayt 5",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "İkinci yolcu istasyona kadar kaç altın harcadı?",
+          "secenekler": [
+            "Yirmi üç",
+            "Yirmi dört",
+            "On iki",
+            "Bir"
+          ],
+          "dogru": 0,
+          "aciklama": "Yirmi üç altınını harcadı, bir tek altını kaldı.",
+          "kaynak": "Slayt 6",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Birinci yolcu, altınlarını bitiren arkadaşına ne öğüt verdi?",
+          "secenekler": [
+            "Geri dön, yeniden altın iste",
+            "Son altınını sakla, harcama",
+            "Çölü yürüyerek geç",
+            "Son altınını bir bilete ver"
+          ],
+          "dogru": 3,
+          "aciklama": "\"Yahu, şu liranı bir bilete ver\" dedi.",
+          "kaynak": "Slayt 7",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki yirmi dört altın neyi anlatır?",
+          "secenekler": [
+            "Yirmi dört arkadaşı",
+            "Bir günün yirmi dört saatini",
+            "Yirmi dört kitabı",
+            "Yirmi dört şehri"
+          ],
+          "dogru": 1,
+          "aciklama": "Yirmi dört altın, her gün bize yeniden verilen yirmi dört saattir.",
+          "kaynak": "Slayt 9",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Hikâyedeki güzel çiftlik neresidir?",
+          "secenekler": [
+            "Saray",
+            "Kabir",
+            "Dünya",
+            "Cennet"
+          ],
+          "dogru": 3,
+          "aciklama": "Çiftlik, hikâyede cenneti anlatır.",
+          "kaynak": "Slayt 9",
+          "zorluk": 1
+        },
+        {
+          "tur": "cumle_tamamlama",
+          "soru": "\"O bilet ise, …\"",
+          "secenekler": [
+            "oruçtur",
+            "ilimdir",
+            "namazdır",
+            "sadakadır"
+          ],
+          "dogru": 2,
+          "aciklama": "\"O bilet ise, namazdır.\"",
+          "kaynak": "Slayt 11",
+          "zorluk": 1
+        },
+        {
+          "tur": "genel",
+          "soru": "Abdestle birlikte beş vakit namaza günde kaç saat yeter?",
+          "secenekler": [
+            "Üç saat",
+            "Bir saat",
+            "Beş saat",
+            "On saat"
+          ],
+          "dogru": 1,
+          "aciklama": "\"Bir tek saat, beş vakit namaza abdestle kâfi gelir.\"",
+          "kaynak": "Slayt 10",
+          "zorluk": 1
+        },
+        {
+          "tur": "cumle_tamamlama",
+          "soru": "Hadis-i şerif: \"Dinin başı İslâm, … ise namazdır.\"",
+          "secenekler": [
+            "çatısı",
+            "yolu",
+            "direği",
+            "kapısı"
+          ],
+          "dogru": 2,
+          "aciklama": "Tirmizî, Îmân 8. Direk giderse çadır yıkılır.",
+          "kaynak": "Slayt 13",
+          "zorluk": 1
+        }
+      ]
+    },
     {
       "id": "set-buz-parcasi-ve-kevser-havuzu",
       "ad": "Buz Parçası ve Kevser Havuzu",

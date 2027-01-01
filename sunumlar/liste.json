@@ -1,7 +1,15 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-30T13:44:44.302064+00:00",
+ "guncelleme": "2027-01-01T15:43:05.488624+00:00",
  "sunumlar": [
+  {
+   "id": "iki-yolcu-ve-altin-bilet",
+   "ad": "İki Yolcu ve Altın Bilet",
+   "yer": "Sözler, Dördüncü Söz · çocuklar",
+   "dosya": "iki-yolcu-ve-altin-bilet.html",
+   "slayt": 16,
+   "tarih": "2027-01-01T15:43:05.488624+00:00"
+  },
   {
    "id": "buz-parcasi-ve-kevser-havuzu",
    "ad": "Buz Parçası ve Kevser Havuzu",
